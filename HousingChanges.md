@@ -9,6 +9,7 @@ Futures Stuff
 * Being able to deal with large deed-restricted low income investment
 * Tenure?
 * Rent control
+* Eviction limitations
 * More complex moving rates
 * How to represent shifting density prefs?
 * How represent less frustrating movement and a wider commuteshed? (also in the halo?)
