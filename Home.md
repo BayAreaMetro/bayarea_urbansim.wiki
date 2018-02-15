@@ -1,3 +1,5 @@
 # Major Upgrade Areas
 
-* [Housing Upgrades](Housing)
+* [General Changes](General Changes)
+* [Housing Upgrades](Housing Changes)
+* [
