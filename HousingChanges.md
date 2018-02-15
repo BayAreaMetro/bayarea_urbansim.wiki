@@ -1,6 +1,9 @@
 # Housing Upgrades and Changes
 
 Futures Stuff
+* Making the Pro Forma Real
+- Separating out land/slot prices
+* Bringing in additional affordability information
 * Tenure?
 * Rent control
 
