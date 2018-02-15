@@ -4,11 +4,15 @@ Futures Stuff
 * Ponder the inconsistencies in two major applications: building enough housing to reach control totals with any zoning VS testing how much housing gets built
 * Making the Pro Forma Real
 * Separating out land/slot prices
+* Very high construction costs for a scenario
 * Bringing in additional affordability information
 * Being able to deal with large deed-restricted low income investment
 * Tenure?
 * Rent control
 * More complex moving rates
+* How to represent shifting density prefs?
+* How represent less frustrating movement and a wider commuteshed? (also in the halo?)
+* large VMT tax (through the logsums ideally)
 
 VS Indicators
 * LU4: regional, county, city, PDA housing production
