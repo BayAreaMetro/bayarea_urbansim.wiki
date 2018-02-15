@@ -2,5 +2,5 @@
 
 * [General Changes](GeneralChanges)
 * [Housing Changes](HousingChanges)
-* [Commercial Changes}(CommercialChanges)
+* [Commercial Changes](CommercialChanges)
 * [Resilience Changes](ResilienceChanges)
