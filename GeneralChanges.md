@@ -2,6 +2,9 @@
 
 Core
 * Volatility Reduction
+* Formalize OppSites approach
+* Allow counts of things outside of zones? (bay, halo)
+* How represent incorporation process
 
 VS Indicators
 * Use new TAZs and new SDs for summaries
