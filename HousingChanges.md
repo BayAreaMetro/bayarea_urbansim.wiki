@@ -2,10 +2,11 @@
 
 Futures Stuff
 * Making the Pro Forma Real
-- Separating out land/slot prices
+* Separating out land/slot prices
 * Bringing in additional affordability information
 * Tenure?
 * Rent control
+* More complex moving rates
 
 VS Indicators
 * LU4: regional, county, city, PDA housing production
