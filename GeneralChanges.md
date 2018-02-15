@@ -1,5 +1,8 @@
 #  General Upgrades and Changes
 
+Core
+* Volatility Reduction
+
 VS Indicators
 * Use new TAZs and new SDs for summaries
 * Add MAZ- and county-level summaries to existing summary tables
