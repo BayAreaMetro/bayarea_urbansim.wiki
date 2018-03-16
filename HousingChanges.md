@@ -1,11 +1,15 @@
 # Housing Upgrades and Changes
 
-Futures Stuff
+Core Improvements
+* Conextual Pro Forma 
+* ttt
+* Affordability Calculator
+
+Potential Improvements
 * Ponder the inconsistencies in two major applications: building enough housing to reach control totals with any zoning VS testing how much housing gets built
 * Making the Pro Forma Real
 * Separating out land/slot prices
 * Very high construction costs for a scenario
-* Bringing in additional affordability information
 * Being able to deal with large deed-restricted low income investment
 * Tenure?
 * Rent control
