@@ -10,10 +10,10 @@ For SLR: A freeform polygon represents two zones (I think just for one future ye
 For Wildfires: A freeform polygon represents the fire extent. Within this area all structures are destroyed and inhabitants displaced (and counted). BUT, with high insurance coverage do we want to randomly set some structures to be temporarily off market and get their same residents back? (Do we want this insurance model to cover all hazards at lower rates though insurance is much rarer for the two above?)
 
 Additions to UrbanSim:
-* [Hazard Input Layer]
+* [Hazard Inputs](HazardInputs): a table and layers
 * 
-* Insurance Model
-* Abandonment Model
+* Insurance Model: just simple sprinkling at rates for different hazards
+* Abandonment Model: do we want a model to remove older, less valuable buildings randomly (this could also help with decline scenarios)
 
 
 
