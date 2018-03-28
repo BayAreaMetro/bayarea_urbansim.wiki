@@ -1,4 +1,4 @@
-This model combines UrbanSim data and external information to calculate the cost of housing experience by different household types. It assumes the following external components work:
+This model combines UrbanSim data and external information to calculate the cost of housing experience by different household types (JUST QUARTILES?). It assumes the following external components work:
 * Explicit tenure
 * True housing prices and rents
 * Rent control
