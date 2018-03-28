@@ -1,10 +1,11 @@
 # Housing Upgrades and Changes
 
 Core Improvements
-* Finish Tenure: base year, assignment, forecast, rent, developer model (and does it support policy)
+* Finish Tenure
 * Pro Forma Two 
 * Housing Cost Model
-* Improved Relocation Rates
+* Hedonic Two
+* Housing Choice Two
 
 
 
