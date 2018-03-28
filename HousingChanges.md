@@ -1,11 +1,11 @@
 # Housing Upgrades and Changes
 
 Core Improvements
-* Finish Tenure
-* Pro Forma Two 
-* Housing Cost Model
-* Hedonic Two
-* Housing Choice Two
+* [FinishTenure](Finish Tenure)
+* [ProFormaTwo](Pro Forma Two) 
+* [HousingCostModel](Housing Cost Model)
+* [HedonicTwo](Hedonic Two)
+* [HousingChoiceTwo](Housing Choice Two)
 
 
 
