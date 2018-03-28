@@ -1,8 +1,9 @@
 # Housing Upgrades and Changes
 
 Core Improvements
-* Conextual Pro Forma 
-* Affordability Calculator
+* Finish Tenure: base year, assignment, forecast, rent, developer model (and does it support policy)
+* Pro Forma Two 
+* Housing Cost
 * Improved Relocation Rates
 
 Potential Improvements
