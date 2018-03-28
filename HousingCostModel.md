@@ -11,6 +11,6 @@ Households are assigned to four situations:
 * Market rate: these households pay an amount that reflects forecast market prices/rents (DO WE WANT TO DO TENURE SEPARATE?]
 
 Additions to UrbanSim
-* New table with 5 year market stuff
+* New table (temp_housing_cost_controls.csv) with 5 year market stuff
 med/avg income for each quartile/segment
 * [Housing Cost Model]
