@@ -1,6 +1,6 @@
 # Major Upgrade Areas
 
-* [General Changes](GeneralChanges)
+* [General Changes]
 * [Housing Changes](HousingChanges)
 * [Commercial Changes](CommercialChanges)
 * [Resilience Changes](ResilienceChanges)
