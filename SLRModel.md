@@ -1,0 +1,1 @@
+1. Polygon(s) are prepared where the area within a poly has the same probability that a parcel within that poly will be inundated during a 
