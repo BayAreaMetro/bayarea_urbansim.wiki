@@ -1,5 +1,3 @@
-#  Resilience Changes
-
 We may represent the type of natural disasters in some scenarios: earthquakes, SLR/heightened flood regime, and 
 wildfires. All of these can be run (optionally) at the start/end of each 5-year period.
 
