@@ -3,5 +3,5 @@
 * [General Changes](GeneralChanges)
 * [Housing Changes](HousingChanges)
 * [Employment Changes](EmploymentChanges)
-* [Resilience Changes](ResilienceChanges)
+* [Hazards Changes](HazardsChanges)
 * [Output Changes](OutputChanges)
