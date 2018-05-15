@@ -1,5 +1,5 @@
 
-# Income variables are directly summarized from MAZ-level counts
+### Income variables are directly summarized from MAZ-level counts
 q1
 q2
 q3
