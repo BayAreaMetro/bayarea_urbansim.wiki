@@ -8,4 +8,4 @@ This work allows the current application version of UrbanSim to produce output f
 ## New Tables
 * maz_geography.csv: maz, taz2, sd22, county
 * empsh_fr_empsix.csv: empsh BY empsix, year; proportion of empsix cat
-* ttt.csv: maz attrs static and external forecast
+* maz_forecast_inputs.csv: maz attrs static and external forecast
