@@ -2,7 +2,7 @@ This work allows the current application version of UrbanSim to produce output f
 
 * [Simple models to produce MAZ-level variables](BAUS1TM2maz)
 * [Simple models to produce TAZ-level variables](BAUS1TM2taz)
-* Region-level variables (occ and age) move directly from REMI to TM2
+* Region-level variables (occ and age) move directly from REMI to TM2 unless done at county level; then we need to scale them cause they are coounts
 * Cleaning drop megaparcel (14112903426942, 2048931)
 
 ## New Tables
