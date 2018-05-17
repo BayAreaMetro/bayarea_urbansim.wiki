@@ -1,14 +1,14 @@
 MAZ-level variables are used as zone size terms in TM2 and the total HH count is used in the Population Synthesizer.
 
-### Demographic Variables
+## Demographic Variables
 
 * HH	Total Households (including group quarters?)
 * POP	Total Population (including group quarters?)
 
-### Employment Variables
+## Employment Variables
 are built by summarizing the the empsix jobs in an MAZ and then proportioning them to the steelhead categories below using the region-level proportions in employment_controls.csv
 
-AGREMPN
+### AGREMPN
 * ag	Agriculture, forestry, fishing and hunting
 * natres	Natural resources
 MWTEMPN
