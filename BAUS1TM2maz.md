@@ -11,22 +11,22 @@ are built by summarizing the the empsix jobs in an MAZ and then proportioning th
 ### AGREMPN
 * ag	Agriculture, forestry, fishing and hunting
 * natres	Natural resources
-MWTEMPN
+### MWTEMPN
 * logis	Logistics services ???
 * man_bio	Biotechnology
 * man_hvy	Heavy manufacturing
 * man_lgt	Light manufacturing
 * man_tech	Tech manufacturing
 * transp	Transportation and warehousing services ???
-RETEMPN
+### RETEMPN
 * eat	Food and drink services
 * hotel	Accommodation services
 * ret_loc	Local retail
 * ret_reg	Regional retail
-FPSEMPN
+### FPSEMPN
 * fire	Finance, insurance and real estate services
 * prof	Professional
-HEREMPN
+### HEREMPN
 * art_rec	Arts, recreation and entertainment services
 * constr	Construction
 
@@ -48,7 +48,7 @@ HEREMPN
 * util	Utilities
 
 * unclass	Unclassified employment
-OTHEMPN
+### OTHEMPN
 
 
 * emp_total	Total Jobs
