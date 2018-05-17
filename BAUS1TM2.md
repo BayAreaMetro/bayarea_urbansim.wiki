@@ -4,3 +4,8 @@ This work allows the current application version of UrbanSim to produce output f
 * [Simple models to produce TAZ-level variables](BAUS1TM2taz)
 * Region-level variables (occ and age) move directly from REMI to TM2
 * Cleaning drop megaparcel (14112903426942, 2048931)
+
+## New Tables
+* maz_geography.csv: maz, taz2, sd22, county
+* empsh_fr_empsix.csv: empsh BY empsix, year; proportion of empsix cat
+* ttt.csv: maz attrs static and external forecast
