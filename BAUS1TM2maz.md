@@ -7,7 +7,7 @@ MAZ-level variables are used as zone size terms in TM2 and the total HH count is
 
 ## Employment Variables
 are built by summarizing the the empsix jobs in an MAZ and then proportioning them to the steelhead categories below using the region-level proportions in employment_controls.csv
-
+* emp_total	Total Jobs
 ### AGREMPN
 * ag	Agriculture, forestry, fishing and hunting
 * natres	Natural resources
@@ -18,6 +18,7 @@ are built by summarizing the the empsix jobs in an MAZ and then proportioning th
 * man_lgt	Light manufacturing
 * man_tech	Tech manufacturing
 * transp	Transportation and warehousing services ???
+* util	Utilities
 ### RETEMPN
 * eat	Food and drink services
 * hotel	Accommodation services
@@ -25,36 +26,23 @@ are built by summarizing the the empsix jobs in an MAZ and then proportioning th
 * ret_reg	Regional retail
 ### FPSEMPN
 * fire	Finance, insurance and real estate services
+* lease	Leasing services
 * prof	Professional
+* serv_bus	Business services
 ### HEREMPN
 * art_rec	Arts, recreation and entertainment services
-* constr	Construction
-
 * ed_high	Post-secondary education
 * ed_k12	Elementary and secondary education
 * ed_oth	Other education services
-
-* gov	Public administration
 * health	Health services
-
-* info	Information services
-* lease	Leasing services
-
-* serv_bus	Business services
 * serv_pers	Personal services
 * serv_soc	Social services
-
-
-* util	Utilities
-
-* unclass	Unclassified employment
-### OTHEMPN
-
-
-* emp_total	Total Jobs
+### OTHERPN
+* constr	Construction
+* info	Information services
+* gov	Public administration
 
 ### Density Variables
-
 * TotInt	Total Intersections
 * DUDen	Dwelling Unit Density
 * EmpDen	Employment Density
