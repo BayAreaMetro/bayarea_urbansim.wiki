@@ -1,5 +1,8 @@
 TAZ-level variables are used to drive the Population Synthesizer
 
+## New Tables
+* 
+
 ### Income Variables 
 are directly summarized from MAZ-level counts
 * q1
