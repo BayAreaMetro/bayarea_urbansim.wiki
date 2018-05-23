@@ -7,7 +7,7 @@ MAZ-level variables are used as zone size terms etc in TM2. The new variables ar
 
 ## Employment Variables (all integers)
 are built by summarizing the the empsix jobs in an MAZ and then proportioning them to the steelhead categories (empsh) below using the region-level proportions for each year in empsh_to_empsix.csv. 
-* **emp_total**	Total Jobs
+* **emp_total**	sum up all jobs
 ### AGREMPN
 * **ag** = AGREMPN * proportion listed for ag in empsh_to_empsix.csv
 * **natres** ETC
