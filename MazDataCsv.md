@@ -35,7 +35,7 @@ are built by summarizing the the empsix jobs in an MAZ and then proportioning th
 * health	Health services
 * serv_pers	Personal services
 * serv_soc	Social services
-### OTHERPN
+### OTHEMPN
 * constr	Construction
 * info	Information services
 * gov	Public administration
