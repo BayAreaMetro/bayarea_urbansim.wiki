@@ -1,7 +1,7 @@
 MAZ-level variables are used as zone size terms etc in TM2.
 
-* **HH**	Total Households (including group quarters?)
-* **POP**	Total Population (including group quarters?)
+* **HH**: Total Households (including group quarters)
+* **POP**: Total Population (including group quarters)
 
 ## Employment Variables
 are built by summarizing the the empsix jobs in an MAZ and then proportioning them to the steelhead categories below using the region-level proportions in employment_controls.csv
