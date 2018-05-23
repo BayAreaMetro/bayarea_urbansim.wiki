@@ -1,5 +1,6 @@
-MAZ-level variables are used as zone size terms etc in TM2.
-
+MAZ-level variables are used as zone size terms etc in TM2. The new variables are bolded below. The table should be set up with a row for each MAZ and columns for each of these variables. The internal names are consistent and the table is produced for each forecast year. The divisions below are for clarity but shouldn't be in the table.
+## MAZ and Demographic variables
+* **MAZ**: integer, maz id from the parcel table
 * **HH**: Total Households (including group quarters)
 * **POP**: Total Population (including group quarters)
 
