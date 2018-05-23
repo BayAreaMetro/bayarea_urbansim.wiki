@@ -1,7 +1,7 @@
 MAZ-level variables are used as zone size terms etc in TM2. The new variables are bolded below. The table should be set up with a row for each MAZ and columns for each of these variables. The internal names are consistent and the table is produced for each forecast year. The divisions below are for clarity but shouldn't be in the table. A template of what the table should look like is at https://github.com/BayAreaMetro/bayarea_urbansim/blob/new_maz/output/temp_maz_data.csv 
 
 ## MAZ and Demographic variables (all integers)
-* **MAZ**: integer, maz id from the parcel table
+* **MAZ**: integer, maz id from maz_forecast_inputs.csv in /data
 * **HH**: Total Households (including group quarters)
 * IGNORE FOR NOW **POP**: Total Population (including group quarters)
 
