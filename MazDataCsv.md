@@ -48,8 +48,5 @@ are built by summarizing the the empsix jobs in an MAZ and then proportioning th
 * **EmpDen**	Employment Density
 * **PopDen**	Population Density
 * **RetEmpDen**	Retail Employment Density
-* **IntDenBin**	Intersection Density Bin
-* **EmpDenBin**	Employment Density Bin
-* **DuDenBin**	Dwelling Unit Density Bin
 * ACRES	MAZ Acres
 
