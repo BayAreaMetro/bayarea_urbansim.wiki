@@ -1,8 +1,8 @@
 This work allows the current application version of UrbanSim to produce output for Travel Model Two. We need to build four tables:
 * [maz_data.csv](MazDataCsv)
 * [maz_marginals.csv](MazMarginalsCsv)
-*
-*
+* [taz_marginals.csv](TazMarginalsCsv)
+* [county_margnials.csv](CountyMarginalsCsv)
 
 * [Simple models to produce MAZ-level variables](BAUS1TM2maz)
 * [Simple models to produce TAZ2-level variables](BAUS1TM2taz2)
