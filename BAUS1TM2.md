@@ -1,5 +1,5 @@
-This work allows the current application version of UrbanSim to produce output for Travel Model Two. We need to build four tables:
-* [maz_data.csv](MazDataCsv)
+This work allows the current application version of UrbanSim to produce output for Travel Model Two. We need to build four tables each period the model runs:
+* [run<number>_maz_data_<year>.csv](MazDataCsv)
 * [maz_marginals.csv](MazMarginalsCsv)
 * [taz_marginals.csv](TazMarginalsCsv)
 * [county_margnials.csv](CountyMarginalsCsv)
