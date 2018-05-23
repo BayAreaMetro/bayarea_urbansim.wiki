@@ -1,6 +1,4 @@
-MAZ-level variables are used as zone size terms in TM2 and the total HH count is used in the Population Synthesizer.
-
-## Demographic Variables
+MAZ-level variables are used as zone size terms etc in TM2.
 
 * HH	Total Households (including group quarters?)
 * POP	Total Population (including group quarters?)
