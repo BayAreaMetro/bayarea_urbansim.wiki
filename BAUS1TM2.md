@@ -4,9 +4,7 @@ This work allows the current application version of UrbanSim to produce output f
 * [taz_marginals.csv](TazMarginalsCsv)
 * [county_margnials.csv](CountyMarginalsCsv)
 
-* [Simple models to produce MAZ-level variables](BAUS1TM2maz)
-* [Simple models to produce TAZ2-level variables](BAUS1TM2taz2)
-* Region-level variables (occ and age) move directly from REMI to TM2 unless done at county level; then we need to scale them cause they are coounts
+### Other Stuff
 * Cleaning drop megaparcel (14112903426942, 2048931)
 
 ## New Tables
