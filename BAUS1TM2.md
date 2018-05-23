@@ -1,5 +1,4 @@
-Please do this work in the new_maz branch
-This work allows the current application version of UrbanSim to produce output for Travel Model Two. These table are much like the existing taz summary tables produced each forecast year in that they simply summarize sum data but also apply simple logic or equations to produce other results. We need to build four tables each period the model runs (with NUMBER equaling the current run number and YEAR equally the current forecast year):
+_Please do this work in the new_maz branch._ This work allows the current application version of UrbanSim to produce output for Travel Model Two. These table are much like the existing taz summary tables produced each forecast year in that they simply summarize sum data but also apply simple logic or equations to produce other results. We need to build four tables each period the model runs (with NUMBER equaling the current run number and YEAR equally the current forecast year):
 * [runNUMBER_maz_data_YEAR.csv](MazDataCsv)
 * [runNUMBER_maz_marginals_YEAR.csv](MazMarginalsCsv)
 * [runNUMBER_taz_marginals_YEAR.csv](TazMarginalsCsv)
