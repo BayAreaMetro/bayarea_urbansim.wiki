@@ -1,15 +1,16 @@
 MAZ-level variables are used as zone size terms etc in TM2. The new variables are bolded below. The table should be set up with a row for each MAZ and columns for each of these variables. The internal names are consistent and the table is produced for each forecast year. The divisions below are for clarity but shouldn't be in the table.
+
 ## MAZ and Demographic variables (all integers)
 * **MAZ**: integer, maz id from the parcel table
 * **HH**: Total Households (including group quarters)
-* **POP**: Total Population (including group quarters)
+* IGNORE FOR NOW **POP**: Total Population (including group quarters)
 
 ## Employment Variables (all integers)
-are built by summarizing the the empsix jobs in an MAZ and then proportioning them to the steelhead categories (empsh) below using the region-level proportions for each year in empsh_to_empsix.csv
+are built by summarizing the the empsix jobs in an MAZ and then proportioning them to the steelhead categories (empsh) below using the region-level proportions for each year in empsh_to_empsix.csv. 
 * **emp_total**	Total Jobs
 ### AGREMPN
-* **ag**
-* **natres**
+* **ag** = AGREMPN * proportion listed for ag in empsh_to_empsix.csv
+* **natres** ETC
 ### MWTEMPN
 * **logis**	
 * **man_bio**
@@ -42,13 +43,13 @@ are built by summarizing the the empsix jobs in an MAZ and then proportioning th
 * **gov**
 
 ### Density Variables
-* TotInt	Total Intersections
-* DUDen	Dwelling Unit Density
-* EmpDen	Employment Density
-* PopDen	Population Density
-* RetEmpDen	Retail Employment Density
-* IntDenBin	Intersection Density Bin
-* EmpDenBin	Employment Density Bin
-* DuDenBin	Dwelling Unit Density Bin
+* IGNORE FOR NOW **TotInt**	Total Intersections
+* **DUDen** =	Dwelling Unit Density
+* **EmpDen**	Employment Density
+* **PopDen**	Population Density
+* **RetEmpDen**	Retail Employment Density
+* **IntDenBin**	Intersection Density Bin
+* **EmpDenBin**	Employment Density Bin
+* **DuDenBin**	Dwelling Unit Density Bin
 * ACRES	MAZ Acres
 
