@@ -2,13 +2,13 @@ if no shr for that maz (#DIV/0! in the table) then use regional average
 
 
 
-* *MAZ*	
-* *num_hh*	
-* *hh_size_1*	
-* *hh_size_2*	
-* *hh_size_3*	
-* *hh_size_4_plus*	
-* *gq_num_hh*	
-* *gq_type_univ*
-* *gq_type_mil*	
-* *gq_type_othnon*
+* **MAZ**	
+* **num_hh**	
+* **hh_size_1**	
+* **hh_size_2**	
+* **hh_size_3**	
+* **hh_size_4_plus**	
+* **gq_num_hh**	
+* **gq_type_univ**
+* **gq_type_mil**	
+* **gq_type_othnon**
