@@ -6,9 +6,10 @@ These MAZ-level variables are used as marginals or contraints for PopulationSim.
 
 
 ### Zone number HH sum
-* **MAZ**	
-* **num_hh**
-### HH size.	if no shr for that maz (#DIV/0! in the table) then use regional average
+* **MAZ**: integer, from data/parcels_geography.csv 
+* **num_hh**: simple sum of number of households (in any income category) in that MAZ
+### HH size.	
+if no shr for that maz (#DIV/0! in the table) then use regional average
 * **hh_size_1**	
 * **hh_size_2**	
 * **hh_size_3**	
