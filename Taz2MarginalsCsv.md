@@ -4,10 +4,10 @@ These TAZ2-level variables are used as marginals or contraints for PopulationSim
 * **TAZ2**: can be taken from bayarea_urbansim/data/taz2_forecast_inputs.csv
 ### Household Income Categories
 These are categories used to segment the HH Loc Choice and other models in BA UrbanSim. So you just sum how many of each are in each TAZ
-* **hh_inc_30**	
-* **hh_inc_30_60**	
-* **hh_inc_60_100**	
-* **hh_inc_100_plus**
+* **hh_inc_30**: refered to in the model as hhq1
+* **hh_inc_30_60**: hhq2 	
+* **hh_inc_60_100**: hhq3
+* **hh_inc_100_plus**: hhq4
 ### Household Worker Count Categories	
 These are done much like the size HH Size categories in the MAZs. So they are forecast by combining two types of data:
 1. The proportion of each TAZ2’s HHs that are in that worker-count category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv.
@@ -16,12 +16,15 @@ These are done much like the size HH Size categories in the MAZs. So they are fo
 * **hh_wrks_1**	
 * **hh_wrks_2**	
 * **hh_wrks_3_plus**
-### Person Age Categories	
-use the HH_size counts for each TAZ (calculated in the MAZ step) to estimate the count of people in each TAZ. Then adjust to meet the 
+### Person Age Categories
+Now we move to person counts. For this one please use the HH_size counts for each TAZ2 (calculated in the MAZ step) to estimate the count of people in each TAZ. Then adjust them with those two types of data:
+1. The proportion of each TAZ2’s persons that are in that age category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv.
+2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for age which is from regional_demographic_forecast.csv [need to create}
 * **pers_age_00_19**	
 * **pers_age_20_34**	
 * **pers_age_35_64**	
 * **pers_age_65_plus**
-### Household Presence of Children	
+### Household Presence of Children
+Scale percentwise by change in youngesty age cat???	
 * **hh_kids_no**	
 * **hh_kids_yes**
