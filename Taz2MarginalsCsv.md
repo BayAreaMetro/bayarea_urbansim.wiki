@@ -1,13 +1,15 @@
 These TAZ2-level variables are used as marginals or contraints for PopulationSim. This table is dependent on calculations in the MazMarginals table so run that one first. The new variables are bolded below. The table should be set up with a row for each TAZ2 and columns for each of these variables. The internal names are constant year-to-year and the table is produced for each forecast year. The divisions below are for clarity but shouldn't be in the table. A template of what the table should look like is at 
 
 ### Zone Number
-* **TAZ2**	
+* **TAZ2**: can be taken from bayarea_urbansim/data/taz2_forecast_inputs.csv
 ### Household Income Categories
+These are categories used to segment the HH Loc Choice and other models in BA UrbanSim. So you just sum how many of each are in each TAZ
 * **hh_inc_30**	
 * **hh_inc_30_60**	
 * **hh_inc_60_100**	
 * **hh_inc_100_plus**
 ### Household Worker Count Categories	
+These are done much like the size HH Size categories in the MAZs. 
 * **hh_wrks_0**	
 * **hh_wrks_1**	
 * **hh_wrks_2**	
