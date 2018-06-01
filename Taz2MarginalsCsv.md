@@ -9,7 +9,9 @@ These are categories used to segment the HH Loc Choice and other models in BA Ur
 * **hh_inc_60_100**	
 * **hh_inc_100_plus**
 ### Household Worker Count Categories	
-These are done much like the size HH Size categories in the MAZs. 
+These are done much like the size HH Size categories in the MAZs. So they are forecast by combining two types of data:
+1. The proportion of each TAZ2’s HHs that are in that worker-count category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv.
+2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for HH size which is from regional_demographic_forecast.csv [need to create}
 * **hh_wrks_0**	
 * **hh_wrks_1**	
 * **hh_wrks_2**	
