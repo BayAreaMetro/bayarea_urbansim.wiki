@@ -11,20 +11,22 @@ These are categories used to segment the HH Loc Choice and other models in BA Ur
 ### Household Worker Count Categories	
 These are done much like the size HH Size categories in the MAZs. So they are forecast by combining two types of data:
 1. The proportion of each TAZ2’s HHs that are in that worker-count category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv.
-2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for HH size which is from regional_demographic_forecast.csv [need to create}
-* **hh_wrks_0**	
-* **hh_wrks_1**	
-* **hh_wrks_2**	
-* **hh_wrks_3_plus**
+2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for HH size which is from regional_demographic_forecast.csv
+* **hh_wrks_0**: get the forecast year region-level proportion from shrwo (short for "SHaRe of households in Worker category 0) in regional_demographic_forecast.csv 		
+* **hh_wrks_1**: get the forecast year region-level proportion from shrw1 in regional_demographic_forecast.csv	
+* **hh_wrks_2**: get the forecast year region-level proportion from shrw2 in regional_demographic_forecast.csv	
+* **hh_wrks_3_plus**: get the forecast year region-level proportion from shrw3 in regional_demographic_forecast.csv
 ### Person Age Categories
 Now we move to person counts. For this one please use the HH_size counts for each TAZ2 (calculated in the MAZ step) to estimate the count of people in each TAZ. Then adjust them with those two types of data:
 1. The proportion of each TAZ2’s persons that are in that age category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv.
-2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for age which is from regional_demographic_forecast.csv [need to create}
-* **pers_age_00_19**	
-* **pers_age_20_34**	
-* **pers_age_35_64**	
-* **pers_age_65_plus**
+2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for age which is from regional_demographic_forecast.csv
+* **pers_age_00_19**: get the forecast year region-level proportion from shra1 (short for SHaRe of households in Age category 1) in regional_demographic_forecast.csv	
+* **pers_age_20_34**: get the forecast year region-level proportion from shra2 in regional_demographic_forecast.csv	
+* **pers_age_35_64**: get the forecast year region-level proportion from shra3 in regional_demographic_forecast.csv	
+* **pers_age_65_plus**: get the forecast year region-level proportion from shra4 in regional_demographic_forecast.csv
 ### Household Presence of Children
-Scale percentwise by change in youngesty age cat???	
+This is another HH count. 
+1. The proportion of each TAZ2’s persons that are in that age category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv.
+2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for age which is from regional_demographic_forecast.csv
 * **hh_kids_no**	
 * **hh_kids_yes**
