@@ -5,7 +5,7 @@ These also provide some population synthesizer constraints.
 ### Occupation Categories
 Again the 2-part approach:
 1. County-level proportions of employed residents in each occupation from bayarea_urbansim/data/county_forecast_inputs.csv
-2. Region-wide forecast in regional_employment_forecast.csv [need to create]
+2. Coumty-wide forecast in county_employment_forecast.csv
 * **pers_occ_management**: 	
 * **pers_occ_professional**	
 * **pers_occ_services**
