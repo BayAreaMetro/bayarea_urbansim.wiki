@@ -17,7 +17,7 @@ These are done much like the size HH Size categories in the MAZs. So they are fo
 * **hh_wrks_2**: get the forecast year region-level proportion from shrw2 in regional_demographic_forecast.csv	
 * **hh_wrks_3_plus**: get the forecast year region-level proportion from shrw3 in regional_demographic_forecast.csv
 ### Person Age Categories
-Now we move to person counts. For this one please use the HH_size counts for each TAZ2 (calculated in the MAZ step) to estimate the count of people in each TAZ. Then adjust them with those two types of data:
+Now we move to person counts. For this one please use the HH_size counts for each TAZ2 (calculated in the MAZ step) to estimate the count of people in each TAZ. You can do this by multiplying the count of HHs with 1 person by 1; HHs w 2 people by 2; HHs w 3 people by 3; **AND HH with 4plus people by 4.781329**. Then adjust them with those two types of data:
 1. The proportion of each TAZ2’s persons that are in that age category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv.
 2. The shift in the region-wide forecast for these categories. This data comes from the regional forecast for age which is from regional_demographic_forecast.csv
 * **pers_age_00_19**: get the forecast year region-level proportion from shra1 (short for SHaRe of households in Age category 1) in regional_demographic_forecast.csv	
