@@ -12,8 +12,8 @@ Three "Futures" define the different scenarios for sea level rise, as a 1', 2', 
 
 2) Temporary Flooding: hazards.py
 - this model will use the "floodier" column of slr_progression_fX.csv to determine the year parcels experience flooding
-- the current approach is to raise the vacancy rates in zones for these parcels
-- in addition, prices will decrease. The recommendation from MTC's resilience planners is to reduce the value of properties by 10%
+- the current approach is to raise the vacancy rates of zones for these parcels
+- in addition, prices will change. The recommendation from MTC's resilience planners is to reduce the value of properties by 10%
 
 
  
