@@ -1,5 +1,6 @@
 # Major Upgrade Areas
 
+* [Higher Res Price Shifter](PriceShifter)
 * [BAUS1 TM2 Compatibility](BAUS1TM2)
 * [Hazards Changes](HazardsChanges)
 * [Trying Out Policy Levers](Levers)
