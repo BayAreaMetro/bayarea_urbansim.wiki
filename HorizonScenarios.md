@@ -17,8 +17,8 @@
 * SLR 1ft, Earthquake 2035: _Hazards Models_
 * Greater pref for urban housing: _shift lc vars inward and toward bart; price shift eastbay; add all opp sites_
 * Greater pref for dispersed employment centers: _shift emp lc vars outward and less clustered; manual conversion of outer malls to office_
-* Telecommute 30% _take jobs out of control totals_
-* Ecommerce 50% (so five times today): _shift retail jobs down; increase logistics; add logistics at malls?_
+* Telecommute 30%: _take jobs out of control totals_
+* Ecommerce 50% (so five times today): _shift retail jobs down; increase logistics/tech; add logistics at malls?_
 * AV 95% (BUT with a lot of sharing): _dealt with by expanding nearby urban for super TNC like landscape_
 * HSR, ARail/Bus, freight drones: _additional attraction to HSR for office and transit for all_
 * Limited interregional
@@ -39,7 +39,7 @@
 * SLR 2ft, Earthquake 2035: _Hazards Models_
 * Greater pref for dispersed housing: _shift lc vars outward and away from bart; price shift delta, outer SV; manual conversion of outer malls to MFD__
 * Greater pref for urban employment: _shift emp lc vars inward and more clustered; shift price vars if needed_ 
-* Ecommerce 50% (so five times today): _shift retail jobs down; increase logistics; add logistics at malls?_
+* Ecommerce 50% (so five times today): _shift retail jobs down; increase logistics/tech; add logistics at malls?_
 * AV 75% (BUT little sharing): _dealt with in the housing and job vars_
 * Hyperloops, Abuses, drones, helicoptors
 * Higher interregional
