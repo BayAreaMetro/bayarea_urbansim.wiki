@@ -24,7 +24,7 @@
 
 # Rising Tides Falling Fortunes
 * 3.20m HHs (so 230K fewer units) 
-* SLR 1ft, Earthquake 2035: _Hazards Models_
+* SLR 3ft, Earthquake 2035: _Hazards Models_
 * Greater pref for urban housing: _shift lc vars inward and toward bart; price shift SF, eastbay_
 * Telecommute 15%: _take jobs out of control totals_
 * Ecommerce 20%
@@ -33,7 +33,7 @@
 
 # Back to the Future
 * 4.04m HHs (so 610K more units)
-* SLR 1ft, Earthquake 2035: _Hazards Models_
+* SLR 2ft, Earthquake 2035: _Hazards Models_
 * Greater pref for dispersed housing: _shift lc vars outward and away from bart; price shift delta, outer SV; manual conversion of outer malls to MFD__
 * Greater pref for urban employment: _shift emp lc vars inward and more clustered; shift price vars if needed_ 
 * Ecommerce 50%: _shift retail jobs down; increase logistics; add logistics at malls?_
