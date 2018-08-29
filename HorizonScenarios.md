@@ -15,7 +15,7 @@
 * OVERALL: more HHs in suburbs/exurbs, more emp in big3/SV/Berkeley/Peninsula
 * 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
 * SLR 2ft, Earthquake 2035: _Hazards Models_
-* Greater pref for dispersed housing: _shift lc vars outward and away from bart; price shift delta, outer SV; manual conversion of outer malls to MFD__
+* Greater pref for dispersed housing: _shift lc vars outward and away from bart; price shift concord, outer SV, northbay; manual conversion of outer malls to MFD__
 * Greater pref for urban employment: _shift emp lc vars inward and more clustered; shift price vars if needed_ 
 * Ecommerce 50% (so five times today): _shift retail jobs down; increase logistics/tech; add logistics at malls?_
 * AV 75% (BUT little sharing): _dealt with in the housing and job vars_
