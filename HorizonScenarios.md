@@ -12,9 +12,10 @@
 * office: distance to best BART and distance to central employment concentrations (currently both negative)
 
 # Clean and Green
+* OVERALL: more HHs in big 3/core, more emp in core/suburbs/exurbs) 
 * 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
 * SLR 1ft, Earthquake 2035: _Hazards Models_
-* Greater pref for urban housing: _shift lc vars inward and toward bart; price shift eastbay_
+* Greater pref for urban housing: _shift lc vars inward and toward bart; price shift eastbay; add all opp sites_
 * Greater pref for dispersed employment centers: _shift emp lc vars outward and less clustered; manual conversion of outer malls to office_
 * Telecommute 30% _take jobs out of control totals_
 * Ecommerce 50%: _shift retail jobs down; increase logistics; add logistics at malls?_
@@ -22,7 +23,8 @@
 * HSR, ARail/Bus, freight drones: _additional attraction to HSR for office and transit for all_
 * Limited interregional
 
-# Rising Tides Falling Fortunes
+# Rising Tides Falling Fortunes (close to baseline with less growth)
+* OVERALL: more HHs in SF/core
 * 3.20m HHs (so 230K fewer units) 
 * SLR 3ft, Earthquake 2035: _Hazards Models_
 * Greater pref for urban housing: _shift lc vars inward and toward bart; price shift SF, eastbay_
@@ -32,6 +34,7 @@
 * Abuses
 
 # Back to the Future
+* OVERALL: more HHs in suburbs/exurbs, more emp in big3/SV/Berkeley/Peninsula
 * 4.04m HHs (so 610K more units)
 * SLR 2ft, Earthquake 2035: _Hazards Models_
 * Greater pref for dispersed housing: _shift lc vars outward and away from bart; price shift delta, outer SV; manual conversion of outer malls to MFD__
