@@ -1,3 +1,6 @@
+# Goals
+* Get some different outputs
+
 # Adjusters
 ## HH
 * prox to jobs and central employment concentrations in hlcm (currently attractors for lower income and repellent for higher)
@@ -11,11 +14,11 @@
 # Clean and Green
 * 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
 * SLR 1ft, Earthquake 2035: _Hazards Models_
-* Greater pref for urban housing
-* Greater pref for dispersed employment centers
-* Telecommute 30%
-* Ecommerce 50%
-* AV 95%
+* Greater pref for urban housing: _shift lc vars inward and toward bart; price shift eastbay_
+* Greater pref for dispersed employment centers (shift emp lc vars outward and less clustered; manual conversion of outer malls to office_
+* Telecommute 30% _take jobs out of control totals_
+* Ecommerce 50%: shift retail jobs down; increase logistics; add logistics at malls?_
+* AV 95%:
 * HSR, ARail/Bus, freight drones
 * Limited interregional
 
