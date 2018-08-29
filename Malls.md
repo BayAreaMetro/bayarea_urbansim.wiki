@@ -1,4 +1,5 @@
 ## Inner Malls
+* Shift to Res in Back to the Future
 Stanford: stays
 SF Mall stays
 Hilltop
@@ -13,7 +14,8 @@ Great Mall
 Union Landing
 Bayfair: stays?
 
-## Outer Malls: Shift to Res in Back to the Future
+## Outer Malls
+* Shift to Res in Back to the Future
 Eastridge
 Oakridge
 Westgate Center
