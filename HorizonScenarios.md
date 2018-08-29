@@ -1,7 +1,6 @@
 # Clean and Green
-* 4.77m HHs
-* SLR 1ft
-* Earthquake 2035
+* 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
+* SLR 1ft, Earthquake 2035: _Hazards Models_
 * Greater pref for urban housing
 * Greater pref for dispersed employment centers
 * Telecommute 30%
@@ -11,9 +10,8 @@
 * Limited interregional
 
 # Rising Tides Falling Fortunes
-* 3.20m HHs
-* SLR 3ft
-* Earthquake 2035
+* 3.20m HHs (so 230K fewer units) 
+* SLR 1ft, Earthquake 2035: _Hazards Models_
 * Greater pref for urban housing
 * Telecommute 15%
 * Ecommerce 20%
@@ -21,9 +19,8 @@
 * Abuses
 
 # Back to the Future
-* 4.04m HHs
-* SLR 2ft
-* Earthquake 2035
+* 4.04m HHs (so 610K more units)
+* SLR 1ft, Earthquake 2035: _Hazards Models_
 * Greater pref for dispersed housing
 * Greater pref for urban employment
 * Ecommerce 50%
