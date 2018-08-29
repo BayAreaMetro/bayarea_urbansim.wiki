@@ -15,8 +15,8 @@ Union Landing
 Bayfair: stays?
 
 ## Outer Malls
-* Shift to Res in Back to the Future
-Eastridge
+* Shift to Emp in Clean and Green
+* Eastridge
 Oakridge
 Westgate Center
 Gilroy Outlets
