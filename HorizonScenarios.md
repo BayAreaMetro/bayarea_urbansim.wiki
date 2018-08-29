@@ -2,9 +2,11 @@
 ## HH
 * prox to jobs and central employment concentrations in hlcm (currently attractors for lower income and repellent for higher)
 ## residential prices
+* dis to BART and central employment concentrations
 ## EMP
 * prox to same-sector jobs and employment concentrations in elcm (currently attractor and mixed)
 ## Comm prices 
+* office: distance to best BART and distance to central employment concentrations (currently both negative)
 
 # Clean and Green
 * 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
