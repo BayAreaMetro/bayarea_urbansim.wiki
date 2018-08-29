@@ -1,4 +1,5 @@
 # Clean and Green
+* 4.77m HHs
 * SLR 1ft
 * Earthquake 2035
 * Greater pref for urban housing
@@ -10,6 +11,7 @@
 * Limited interregional
 
 # Rising Tides Falling Fortunes
+* 3.20m HHs
 * SLR 3ft
 * Earthquake 2035
 * Greater pref for urban housing
@@ -19,6 +21,7 @@
 * Abuses
 
 # Back to the Future
+* 4.04m HHs
 * SLR 2ft
 * Earthquake 2035
 * Greater pref for dispersed housing
