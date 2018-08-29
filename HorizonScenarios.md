@@ -1,3 +1,11 @@
+# Adjusters
+## HH
+* prox to jobs and central employment concentrations in hlcm (currently attractors for lower income and repellent for higher)
+## residential prices
+## EMP
+* prox to same-sector jobs and employment concentrations in elcm (currently attractor and mixed)
+## Comm prices 
+
 # Clean and Green
 * 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
 * SLR 1ft, Earthquake 2035: _Hazards Models_
