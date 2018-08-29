@@ -7,6 +7,7 @@
 * Ecommerce 50%
 * AV 95%
 * HSR, ARail/Bus, freight drones
+* Limited interregional
 
 # Rising Tides Falling Fortunes
 * SLR 3ft
@@ -25,3 +26,5 @@
 * Ecommerce 50%
 * AV 75%
 * Hyperloops, Abuses, drones, helicoptors
+* Higher interregional
+* 240K annual immigrants to BA
