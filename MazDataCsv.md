@@ -4,7 +4,7 @@ All output file should be in /Runs
 ## MAZ and Demographic variables (all integers)
 * **MAZ**: integer, maz id from maz_geography.csv in /data (note that the parcel to maz lookup ( at https://mtcdrive.box.com/s/n4nxgws8ygdud7s9xl6v215li0u6047g , this file is too big to work well in GitHub) also contains parcels linked to maz 999999 which means they are covered; most of these are in the Bay and will not develop but if things don't add up check these unmatched polys)
 * **HH**: Total Households (including group quarters)
-* IGNORE FOR NOW **POP**: Total Population (including group quarters)
+* **POP**: Total Population (including group quarters)
 
 ## Employment Variables (all integers)
 are built by summarizing the the empsix jobs in an MAZ and then proportioning them to the steelhead categories (empsh) below using the region-level proportions for each year in empsh_to_empsix.csv. 
@@ -42,11 +42,3 @@ are built by summarizing the the empsix jobs in an MAZ and then proportioning th
 * **constr**
 * **info**
 * **gov**
-
-### Density Variables
-* IGNORE FOR NOW **TotInt**	Total Intersections
-* **DUDen** =	Dwelling Unit Density
-* **EmpDen**	Employment Density
-* **PopDen**	Population Density
-* **RetEmpDen**	Retail Employment Density
-* ACRES	MAZ Acres
