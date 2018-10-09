@@ -13,9 +13,9 @@ Square Feet
 3.533e-02**
 Bathrooms
 5.051e-02**
-Mid-Century
+Mid-Century (1940-2010)
 -1.715e-01**
-New
+New (post 2010)
 6.934e-02*
 Housing Density within 1km
 2.164e-03**
