@@ -20,4 +20,4 @@ We want to build the hedonic with with year 2015 logsums. We will will want to u
 * 2040 2045_07_04
 * 2045 2045_07_04
 * 2050 2045_07_04
-
+* We would also like to get the segmentation variables for each future year from the segmentation table above. All rows are identical now but they will change.
