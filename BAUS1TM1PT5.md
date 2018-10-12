@@ -9,7 +9,7 @@ Here we are redoing some of the recently added postprocessing that was built for
 * **hh_size_2**	
 * **hh_size_3** 		
 * **hh_size_4_plus**
-* **gq_num_hh**	
+* **gq_num_hh**	this is calculated by summing the MAZs in each TAZ1454 using maz22_taz1454_lookup.csv
 * **gq_type_univ**
 * **gq_type_mil**	
 * **gq_type_othnon**
