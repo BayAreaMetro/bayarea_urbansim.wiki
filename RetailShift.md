@@ -10,7 +10,24 @@
 * Broadway Plaza, WC
 * Town Center Corte Madera
 ### Tier Two
+* Hillsdale
+* Santa Rosa Plaza
+* Emeryville
+* Stonestown?
+* Oakridge San Jose
+* Solano Town Center
+* Bel Aire Plaza, Northwood Shopping Center
+* Serramonte?
+* Central Fremont
+* Bayfair?
 ### Tier Three
+* Tanforan
+* Valco
+* Eastridge
+* Great Mall
+* NewPark
+* Eastmont
+* Hilltop
 
 ### five-star, four
 * **Union Square**
@@ -26,7 +43,8 @@
 * El Charro Rd Livermore
 * Willows Shopping Center Concord
 * Gateway Plaza Vallejo
-
+* Northgate
+* Coddington
 ### Apple Stores
 * 4th Street Berkeley
 * Burlingame
