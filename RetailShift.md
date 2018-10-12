@@ -27,7 +27,7 @@
 * Alameda South Shore Center
 ### Tier Three
 * Tanforan
-* Valco
+* Valico
 * Eastridge
 * Great Mall
 * Eastmont
