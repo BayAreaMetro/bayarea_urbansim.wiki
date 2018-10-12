@@ -5,6 +5,7 @@
 * Union Square, Westfield, Metreon?
 ### Tier One
 * Stanford, Palo Alto
+* City Place Santa Clara? (will have 1.5m sqft largest in BA)
 * Valley Fair, Santana Row
 * NewPark?
 * Stoneridge
