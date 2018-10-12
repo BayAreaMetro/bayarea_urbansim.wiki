@@ -13,7 +13,8 @@
 * Town Center Corte Madera
 ### Tier Two
 * Hillsdale
-* Santa Rosa Plaza
+
+* Coddington is this the main maill? rent is almost double)
 * Emeryville
 * Stonestown?
 * Oakridge San Jose
@@ -33,7 +34,7 @@
 * Eastmont
 * Hilltop
 * Northgate
-* Coddington (or is this the main maill?)
+* Santa Rosa Plaza
 * Southland Mall Hayward
 * Pacific Commons Fremont?
 
