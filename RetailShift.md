@@ -1,14 +1,35 @@
 ## Retail Geography
 
-###five-star
-Union Square
-Westfield SF
-Stanford Shopping Center
-Palo Alto University Ave
-Prospect Rd SW San Jose
+###five-star, four
+* **Union Square**
+* **Westfield SF**, Metreon?
+* Geary and Presidio
+* Fish Wharf
+* Stanford Shopping Center
+* Palo Alto University Ave
+* Prospect Rd SW San Jose
+* Valley Fair
+* Component Station N San Jose
+* City Centre Sunnyvale
+* El Charro Rd Livermore
+* Willows Shopping Center Concord
+* Gateway Plaza Vallejo
+
+### Apple Stores
+4th Street Berkeley
+Burlingame
+Corta Madera
+Cupertino at Apple
+Emeryville
+Los Gatos
+Palo ALto
+Stanford
+Stoneridge
+Chestnut St
+Stonestown
+Union Squae
+Oakridge
+Hillsdale
 Valley Fair
-Component Station N San Jose
-City Centre Sunnyvale
-El Charro Rd Livermore
-Willows Shopping Center Concord
-Gateway Plaza Vallejo
+Santa Rosa Plaza
+Broadway Plaza in WC
