@@ -13,14 +13,12 @@
 * Town Center Corte Madera
 ### Tier Two
 * Hillsdale
-
 * Coddington is this the main maill? rent is almost double)
 * Emeryville
 * Stonestown?
 * Oakridge San Jose
 * Sunvalley Concord
 * Solano Town Center
-* Bel Aire Plaza, Northwood Shopping Center (Napa)
 * Serramonte?
 * Central Fremont
 * Bayfair?
