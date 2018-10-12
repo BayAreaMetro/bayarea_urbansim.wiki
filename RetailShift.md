@@ -1,6 +1,16 @@
-## Retail Geography
+### Retail Geography
 
-###five-star, four
+## Tiering
+### Tier Zero
+* Union Square, Westfield, Metreon?
+### Tier One
+* Stanford, Palo Alto
+* Valley Fair, Santana Row
+
+### Tier Two
+### Tier Three
+
+### five-star, four
 * **Union Square**
 * **Westfield SF**, Metreon?
 * Geary and Presidio
@@ -16,20 +26,20 @@
 * Gateway Plaza Vallejo
 
 ### Apple Stores
-4th Street Berkeley
-Burlingame
-Corta Madera
-Cupertino at Apple
-Emeryville
-Los Gatos
-Palo ALto
-Stanford
-Stoneridge
-Chestnut St
-Stonestown
-Union Squae
-Oakridge
-Hillsdale
-Valley Fair
-Santa Rosa Plaza
-Broadway Plaza in WC
+* 4th Street Berkeley
+* Burlingame
+* Corta Madera
+* Cupertino at Apple
+* Emeryville
+* Los Gatos
+* Palo ALto
+* Stanford
+* Stoneridge
+* Chestnut St
+* Stonestown
+* Union Squae
+* Oakridge
+* Hillsdale
+* Valley Fair
+* Santa Rosa Plaza
+* Broadway Plaza in WC
