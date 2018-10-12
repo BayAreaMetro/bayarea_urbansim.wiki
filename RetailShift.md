@@ -6,7 +6,9 @@
 ### Tier One
 * Stanford, Palo Alto
 * Valley Fair, Santana Row
-
+* Stoneridge
+* Broadway Plaza, WC
+* Town Center Corte Madera
 ### Tier Two
 ### Tier Three
 
