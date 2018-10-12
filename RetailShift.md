@@ -6,6 +6,7 @@
 ### Tier One
 * Stanford, Palo Alto
 * Valley Fair, Santana Row
+* NewPark?
 * Stoneridge
 * Broadway Plaza, WC
 * Town Center Corte Madera
@@ -27,7 +28,6 @@
 * Valco
 * Eastridge
 * Great Mall
-* NewPark
 * Eastmont
 * Hilltop
 * Northgate
