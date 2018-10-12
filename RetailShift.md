@@ -28,6 +28,8 @@
 * NewPark
 * Eastmont
 * Hilltop
+* Northgate
+* Coddington (or is this the main maill?)
 
 ### five-star, four
 * **Union Square**
@@ -43,8 +45,7 @@
 * El Charro Rd Livermore
 * Willows Shopping Center Concord
 * Gateway Plaza Vallejo
-* Northgate
-* Coddington
+
 ### Apple Stores
 * 4th Street Berkeley
 * Burlingame
