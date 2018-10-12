@@ -34,6 +34,7 @@
 * Hilltop
 * Northgate
 * Coddington (or is this the main maill?)
+* Southland Mall Hayward
 
 ### five-star, four
 * **Union Square**
