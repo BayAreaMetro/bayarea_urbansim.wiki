@@ -3,6 +3,8 @@
 * [New Residential Hedonic](HedonicTwo)
 * [BAUS1 TM1PT5 Compatibility](BAUS1TM1PT5)
 * [BAUS1 TM2 Compatibility](BAUS1TM2)
+* [Retail Shift Strategy](RetailShift)
+* [AV Impacts on Parking](AvPkg)
 * [Horizon Scenarios](HorizonScenarios)
 * [Higher Res Price Shifter](PriceShifter)
 * [Hazards Changes](HazardsChanges)
