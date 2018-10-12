@@ -17,8 +17,9 @@
 * Emeryville
 * Stonestown?
 * Oakridge San Jose
+* Sunvalley Concord
 * Solano Town Center
-* Bel Aire Plaza, Northwood Shopping Center
+* Bel Aire Plaza, Northwood Shopping Center (Napa)
 * Serramonte?
 * Central Fremont
 * Bayfair?
