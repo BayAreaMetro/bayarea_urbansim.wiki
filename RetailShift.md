@@ -21,6 +21,7 @@
 * Central Fremont
 * Bayfair?
 * Somersville Town Center and nearby plazas
+* Alameda South Shore Center
 ### Tier Three
 * Tanforan
 * Valco
