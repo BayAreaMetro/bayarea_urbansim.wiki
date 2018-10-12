@@ -20,6 +20,7 @@
 * Serramonte?
 * Central Fremont
 * Bayfair?
+* Somersville Town Center and nearby plazas
 ### Tier Three
 * Tanforan
 * Valco
