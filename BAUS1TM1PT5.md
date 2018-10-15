@@ -5,18 +5,18 @@ Here we are redoing some of the recently added postprocessing that was built for
 * **HH**
 * **POP**
 ### From previous maz marginals
-* **hh_size_1**:	
+* **hh_size_1**: same  as before	
 * **hh_size_2**	
 * **hh_size_3** 		
 * **hh_size_4_plus**
-* **gq_num_hh**	this is calculated by summing the MAZs in each TAZ1454 using maz22_taz1454_lookup.csv
+* **gq_num_hh**	the GQ ones are calculated by summing the MAZs in each TAZ1454 using maz22_taz1454_lookup.csv
 * **gq_type_univ**
 * **gq_type_mil**	
 * **gq_type_othnon**
 ### From previous taz2 marginals
-* **hh_wrks_0**	
+* **hh_wrks_0**	same as before
 * **hh_wrks_1**
 * **hh_wrks_2**
 * **hh_wrks_3_plus**
-* **hh_kids_no**
+* **hh_kids_no** same as before
 * **hh_kids_yes**
