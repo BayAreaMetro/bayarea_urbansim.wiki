@@ -11,29 +11,7 @@
 ## Comm prices 
 * office: distance to best BART and distance to central employment concentrations (currently both negative)
 
-# Back to the Future
-* OVERALL: more HHs in suburbs/exurbs, more emp in big3/SV/Berkeley/Peninsula
-* 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
-* SLR 2ft, Earthquake 2035: _Hazards Models_
-* Greater pref for dispersed housing: _shift lc vars outward and away from bart; price shift concord, outer SV, northbay; manual conversion of [outer malls](Malls) to MFD__
-* Greater pref for urban employment: _shift emp lc vars inward and more clustered; shift price vars if needed_ 
-* Ecommerce 50% (so five times today): _shift retail jobs down; increase logistics/tech; shift retail rents down; add logistics at malls?_
-* AV 75% (BUT little sharing): _dealt with in the housing and job vars_
-* Hyperloops, Abuses, drones, helicoptors
-* Higher interregional
-* 240K annual immigrants to BA
-
-# Rising Tides Falling Fortunes (close to baseline with less growth)
-* OVERALL: more HHs in Big3/core
-* 3.20m HHs (so 230K fewer units) 
-* SLR 3ft, Earthquake 2035: _Hazards Models_
-* Greater pref for urban housing: _shift lc vars inward and toward bart; price shift SF, eastbay_
-* Telecommute 15%: _take jobs out of control totals_
-* Ecommerce 20% (so two times today)
-* AV 10%
-* Abuses
-
-# Clean and Green
+# Clean and Green (Scenario 1)
 * OVERALL: more HHs in big 3/core, more emp in core/suburbs/exurbs) 
 * 4.04m HHs (so 610K more units)
 * SLR 1ft, Earthquake 2035: _Hazards Models_
@@ -44,3 +22,25 @@
 * AV 95% (BUT with a lot of sharing): _dealt with by expanding nearby urban for super TNC like landscape_
 * HSR, ARail/Bus, freight drones: _additional attraction to HSR for office and transit for all_
 * Limited interregional
+
+# Rising Tides Falling Fortunes (close to baseline with less growth) (Scenario 2)
+* OVERALL: more HHs in Big3/core
+* 3.20m HHs (so 230K fewer units) 
+* SLR 3ft, Earthquake 2035: _Hazards Models_
+* Greater pref for urban housing: _shift lc vars inward and toward bart; price shift SF, eastbay_
+* Telecommute 15%: _take jobs out of control totals_
+* Ecommerce 20% (so two times today)
+* AV 10%
+* Abuses
+
+# Back to the Future (Scenario 5)
+* OVERALL: more HHs in suburbs/exurbs, more emp in big3/SV/Berkeley/Peninsula
+* 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
+* SLR 2ft, Earthquake 2035: _Hazards Models_
+* Greater pref for dispersed housing: _shift lc vars outward and away from bart; price shift concord, outer SV, northbay; manual conversion of [outer malls](Malls) to MFD__
+* Greater pref for urban employment: _shift emp lc vars inward and more clustered; shift price vars if needed_ 
+* Ecommerce 50% (so five times today): _shift retail jobs down; increase logistics/tech; shift retail rents down; add logistics at malls?_
+* AV 75% (BUT little sharing): _dealt with in the housing and job vars_
+* Hyperloops, Abuses, drones, helicoptors
+* Higher interregional
+* 240K annual immigrants to BA
