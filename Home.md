@@ -1,5 +1,6 @@
 # Major Upgrade Areas
 
+* [Things that can be set for a particular scenario](ScenarioLevers)
 * [New Residential Hedonic](HedonicTwo)
 * [BAUS1 TM1PT5 Compatibility](BAUS1TM1PT5)
 * [BAUS1 TM2 Compatibility](BAUS1TM2)
