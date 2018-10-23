@@ -24,7 +24,7 @@ Now we move to person counts. For this one please use the HH_size counts for eac
 * **pers_age_20_34**: get the forecast year region-level proportion from shra2 in regional_demographic_forecast.csv	
 * **pers_age_35_64**: get the forecast year region-level proportion from shra3 in regional_demographic_forecast.csv	
 * **pers_age_65_plus**: get the forecast year region-level proportion from shra4 in regional_demographic_forecast.csv
-**3. THEN SCALE THE COUNTS EVENLY UP SO THAT THEY MATCH THE TOTPOP VAR IN REGIONAL_CONTROLS.CSV**
+3. **THEN SCALE THE COUNTS EVENLY UP SO THAT THEY MATCH THE TOTPOP VAR IN REGIONAL_CONTROLS.CSV**
 ### Household Presence of Children
 This is another HH count done like the size categories. The idea here is produce forecasts for each future year that depend on two things:
 1. The proportion of each TAZ2’s HHs that are in that children-presence category in 2010. This data comes from bayarea_urbansim/data/taz2_forecast_inputs.csv. A few TAZ don’t have share listed (#DIV/0! in the table) for 2010 because there are no HHs; for these please sub in the regional average 2010 proportion which is the variables shrn_2010 and shry_2010 in the bayarea_urbansim/data/region_forecast_inputs.csv.
