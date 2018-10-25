@@ -36,6 +36,7 @@
 * Abuses
 
 # Back to the Future (Scenario 5)
+* CURRENT BEST RUN % HH GROWTH 57/22/17/11 AND % EMP GROWTH 66/24/06/04
 * OVERALL: more HHs in suburbs/exurbs, more emp in big3/SV/Berkeley/Peninsula
 * 4.77m HHs (PBA40 was 3.43m by 2040, so 1.34m more units)
 * SLR 2ft, Earthquake 2035: _Hazards Models_
