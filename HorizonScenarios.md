@@ -12,6 +12,7 @@
 * office: distance to best BART and distance to central employment concentrations (currently both negative)
 
 # Clean and Green (Scenario 1)
+* CURRENT BEST RUN % HH GROWTH 56/23/13/07 AND % EMP GROWTH 75/15/05/05
 * OVERALL: more HHs in big 3/core, more emp in core/suburbs/exurbs) 
 * 4.04m HHs (so 610K more units)
 * SLR 1ft, Earthquake 2035: _Hazards Models_
@@ -24,6 +25,7 @@
 * Limited interregional
 
 # Rising Tides Falling Fortunes (close to baseline with less growth) (Scenario 2)
+* CURRENT BEST RUN % HH GROWTH 67/12/12/10 AND % EMP GROWTH 104/-10/-01/08
 * OVERALL: more HHs in Big3/core
 * 3.20m HHs (so 230K fewer units) 
 * SLR 3ft, Earthquake 2035: _Hazards Models_
