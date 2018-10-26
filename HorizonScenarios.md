@@ -13,7 +13,7 @@
 
 # Clean and Green (Scenario 1)
 * CURRENT BEST RUN % HH GROWTH 56/23/13/07 AND % EMP GROWTH 73/16/05/05
-* CURRENT MODS: made dev proj more like 3, [halved importance of regional dis in nrh]
+* CURRENT MODS: made dev proj more like 3, halved importance of regional dis in nrh,[office near, lrt1]
 * OVERALL: more HHs in big 3/core, more emp in core/suburbs/exurbs) 
 * 4.04m HHs (so 610K more units)
 * SLR 1ft, Earthquake 2035: _Hazards Models_
