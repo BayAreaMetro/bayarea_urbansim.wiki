@@ -2,6 +2,11 @@
 * Get some different outputs
 
 # Adjusters
+We can implement changing preferences in a few ways (most useful first):
+* We can change the price shifters to make housing more expensive in the areas we want to shift housing preference toward: Do this by changing price shifters table in /Data
+* We can modify the coefficients on the the hedonic models so that prices are higher in areas we want to shift the housing OR firms preferences toward: Do this by manually decreasing or increasing the coefficient values in the model configuration tables
+* We can add large projects to the Development Projects list that shift growth to those locations
+* We can modify the coefficients in the demand side models (i.e., hh and employment Location Choice Models)
 ## HH
 * prox to jobs and central employment concentrations in hlcm (currently attractors for lower income and repellent for higher)
 ## residential prices
