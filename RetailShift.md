@@ -24,8 +24,8 @@
 * Bayfair?
 * Somersville Town Center and nearby plazas
 * Alameda South Shore Center
-### Tier Three (ie first to conver)
 * Tanforan
+### Tier Three (ie first to convert)
 * Valico
 * Eastridge
 * Great Mall
