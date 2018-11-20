@@ -24,7 +24,7 @@
 * Bayfair?
 * Somersville Town Center and nearby plazas
 * Alameda South Shore Center
-### Tier Three
+### Tier Three (ie first to conver)
 * Tanforan
 * Valico
 * Eastridge
@@ -36,7 +36,8 @@
 * Southland Mall Hayward
 * Pacific Commons Fremont?
 
-### five-star, four
+### SOME THINGS TO MAYBE CONSIDER
+# five-star, four costar ratings
 * **Union Square**
 * **Westfield SF**, Metreon?
 * Geary and Presidio
@@ -51,7 +52,7 @@
 * Willows Shopping Center Concord
 * Gateway Plaza Vallejo
 
-### Apple Stores
+# Apple Stores
 * 4th Street Berkeley
 * Burlingame
 * Corta Madera
