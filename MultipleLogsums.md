@@ -1,4 +1,4 @@
-#Multiple Logsums
+# Multiple Logsums
 
 This allows us to reference different logsum files for each forecast year. The referencing occurs in settings.yml. If a setting doens't exist a default is used. Any referenced files are combined and used in the hedonic during simulation (just like the basic one has been used). 
 
