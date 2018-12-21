@@ -1,5 +1,9 @@
 # Major Upgrade Areas
 
+* [Multiple Logsums](MultipleLogsums)
+* [Move More Stuff into Scenario Framework](ScenarioFrameAdds)
+* [Allow Minimum Density Requirement](MinimumDensities)
+-----------------------------------
 * [Things that can be set for a particular scenario](ScenarioLevers)
 * [New Residential Hedonic](HedonicTwo)
 * [BAUS1 TM1PT5 Compatibility](BAUS1TM1PT5)
