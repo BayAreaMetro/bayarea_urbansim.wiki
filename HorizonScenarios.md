@@ -17,7 +17,7 @@ We can implement changing preferences in a few ways (most useful first):
 * office: distance to best BART and distance to central employment concentrations (currently both negative)
 
 # Clean and Green (Scenario 1)
-* CURRENT BEST RUN % HH GROWTH 56/24/13/07 AND % EMP GROWTH 72/16/06/06
+* CURRENT BEST RUN % HH GROWTH 60/16/12/11 [too much in exurb] AND % EMP GROWTH 73/14/06/07
 * CURRENT MODS: made dev proj more like 3, halved importance of regional dis in nrh, office near, lrt [halved bart1, zeroed out stanford, halved emb again] also elcm
 * OVERALL: more HHs in big 3/core, more emp in core/suburbs/exurbs) 
 * 4.04m HHs (so 610K more units)
