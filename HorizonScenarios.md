@@ -34,7 +34,7 @@ We can implement changing preferences in a few ways (most useful first):
 * Limited interregional
 
 # Rising Tides Falling Fortunes (close to baseline with less growth) (Scenario 2)
-* CURRENT BEST RUN % HH GROWTH 67/12/12/10 AND % EMP GROWTH 104/-10/-01/08
+* CURRENT BEST RUN % HH GROWTH 66/12/10/12 AND % EMP GROWTH 105/-9/-02/07 (r16)
 * OVERALL: more HHs in Big3/core
 * 3.20m HHs (so 230K fewer units) 
 * SLR 3ft, Earthquake 2035: _Hazards Models_
