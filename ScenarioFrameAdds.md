@@ -10,7 +10,8 @@ Need ability to rename all three control files for each scenario (households, em
 
 Implemented as follows. In settings.yaml, control_tables followed by the type of control total table should implemented exactly as below. The generic and scenario specific table identifiers must be as below with the {s_} signifying the scenario number. The filenames after the colon can point to any file with the correct format found in the data directory.
 
-```control_tables: 
+``` 
+control_tables: 
   household: 
     household_controls_input_file: household_controls.csv 
     s4_household_controls_input_file: s4_household_controls.csv 
