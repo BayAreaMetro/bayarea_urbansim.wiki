@@ -17,7 +17,8 @@ Need ability to rename all three control files for each scenario (households, em
     s4_employment_controls_input_file: s4_employment_controls.csv 
   regional: 
     regional_controls_input_file: regional_controls.csv 
-    s4_regional_controls_input_file: s4_regional_controls.csv```
+    s4_regional_controls_input_file: s4_regional_controls.csv 
+```
 
 ### Model Coefficients
 The same way as the Control Totals. Defaults to standard but any mention in the yaml subs in a replacement file for just that model in just that scenario.
