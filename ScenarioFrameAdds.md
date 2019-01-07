@@ -26,6 +26,8 @@ control_tables:
 ### Model Coefficients
 The same way as the Control Totals. Defaults to standard but any mention in the yaml subs in a replacement file for just that model in just that scenario.
 
+The configurable model specification settings closely resemble the control totals setting above. The model_configs header, general model type (hlcm, elcm, etc.), and specific model type w/scenario marker should follow the exact pattern shown below. The yaml filenames after the colons need not follow a pattern but must point to a file found in the configs directory.
+
 ``` 
 model_configs: 
   hlcm: 
