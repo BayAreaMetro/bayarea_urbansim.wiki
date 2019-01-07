@@ -16,3 +16,19 @@ logsum_s1 =
 ### optional year and scenario is third override
 logsum_2010_s1 =
 ...
+
+Follows the pattern below. The logsums header and mandatory and non-mandatory sub-headers must be included in settings.yaml. The logsum file pointers can include a year indicator (logsum_2010), a scenario indicator (logsum_4) or both (logsum_2010_4). The type of logsum pointer that is used in the initial year of simulation will be used throughout the simulation. For example, logsum_4 takes precedence over the year indicator pointers. Therefore, that file will be used throughout the simulation. It will not switch in 2020. In the case of the non-mandatory pointers below, when scenario 4 is run, the simulation will point to logsum_2010_4 in 2010 and 2015 and then to logsum_2020_4 in all subsequent years.
+
+``` 
+logsums: 
+  mandatory:
+    logsum: 06_002_mandatoryAccessibilities.csv
+    logsum_2010: 2010_06_002_mandatoryAccessibilities.csv 
+    logsum_2020: 2020_06_002_mandatoryAccessibilities.csv
+    logsum_4: s4_06_002_mandatoryAccessibilities.csv
+  non_mandatory: 
+    logsum_2010: 2010_06_002_nonMandatoryAccessibilities.csv 
+    logsum_2020: 2020_06_002_nonMandatoryAccessibilities.csv
+    logsum_2010_4: s4_2010_06_002_nonMandatoryAccessibilities.csv 
+    logsum_2020_4: s4_2010_06_002_nonMandatoryAccessibilities.csv 
+```
