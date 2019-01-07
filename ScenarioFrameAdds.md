@@ -25,3 +25,25 @@ control_tables:
 
 ### Model Coefficients
 The same way as the Control Totals. Defaults to standard but any mention in the yaml subs in a replacement file for just that model in just that scenario.
+
+``` 
+model_configs: 
+  hlcm: 
+    hlcm_owner_config: hlcm_owner.yaml 
+    s4_hlcm_owner_config: s4_hlcm_owner.yaml 
+    hlcm_owner_lowincome_config: hlcm_owner_lowincome.yaml 
+    s4_hlcm_owner_lowincome_config: s4_hlcm_owner_lowincome.yaml 
+    hlcm_owner_no_unplaced_config: hlcm_owner_no_unplaced.yaml 
+    hlcm_renter_config: hlcm_renter.yaml 
+    hlcm_renter_lowincome_config: hlcm_renter_lowincome.yaml 
+    hlcm_renter_no_unplaced_config: hlcm_renter_no_unplaced.yaml 
+  elcm: 
+    elcm_config: elcm.yaml 
+    s4_elcm_config: s4_elcm.yaml 
+  rsh: 
+    rsh_config: rsh.yaml 
+  rrh: 
+    rrh_config: rrh.yaml 
+  nrh: 
+    nrh_config: nrh.yaml 
+```
