@@ -2,7 +2,7 @@
 ### Overview
 * Have most factors covered: different control totals, varying preferences, hazards
 * Do not have logsums reflecting AVs yet
-* All scenarios use PBA40 policies such as PDA upzoning (and this drives a lot of what happens)
+* All scenarios use PBA40 policies such as PDA upzoning (and this drives a lot of what happens with all scenarios seeing a lot of PDA growth)
 ### Households
 * Most areas grow somewhat by 2050 with Marin not so much
 * Big exceptions are from hazards: elimination of some units do to SLR; large loss of units in greater Hayward from the 2035 earthquake affects 2050 totals
