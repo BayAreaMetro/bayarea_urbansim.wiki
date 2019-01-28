@@ -4,11 +4,16 @@
 * Do not have logsums reflecting AVs yet
 * All scenarios use PBA40 policies such as PDA upzoning (and this drives a lot of what happens)
 ### Households
-* Most areas grow somewhat by 2050
+* Most areas grow somewhat by 2050 with Marin not so much
 * Big exceptions are from hazards: elimination of some units do to SLR; large loss of units in greater Hayward from the 2035 earthquake affects 2050 totals
-*
+* C
+* R
+* B
 ### Employment
-
+* Most area grow by 2050 in all scenarios but some see employment declines in the suburbs with low growth and less retail
+* C
+* R
+* B
 
 # Major Upgrade Areas
 
