@@ -1,3 +1,13 @@
+# Exec Presentation Jan 29
+### Overview
+* Have most factors covered: different control totals, varying preferences, hazards
+* Do not have logsums reflecting AVs yet
+* All scenarios use PBA40 policies such as PDA upzoning (and this drives a lot of what happens)
+### Households
+* 
+### Employment
+
+
 # Major Upgrade Areas
 
 ### Conor
