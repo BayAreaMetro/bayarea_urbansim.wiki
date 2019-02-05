@@ -17,7 +17,10 @@ We can implement changing preferences in a few ways (most useful first):
 * office: distance to best BART and distance to central employment concentrations (currently both negative)
 
 # PBA40 for comparison
+* 2015 STATIC HH: 39/27/20/13; EMP: 
 * HH pct of growth: 52/22/15/12 AND EMP: 58/24/14/4
+
+
 
 # Clean and Green (Scenario 1)
 * CURRENT BEST RUN % HH GROWTH 56/20/15/9 AND % EMP GROWTH 75/14/05/06 [OLD LOGSUMS: HH GROWTH 60/16/12/11 AND % EMP GROWTH 73/14/06/07]
@@ -34,7 +37,8 @@ We can implement changing preferences in a few ways (most useful first):
 * Limited interregional
 
 # Rising Tides Falling Fortunes (close to baseline with less growth) (Scenario 2)
-* CURRENT BEST RUN % HH GROWTH 66/12/10/12 AND % EMP GROWTH 105/-9/-02/07 (r16)
+* STATIC SHARES HH: 42/25/19/14
+* CURRENT BEST RUN % HH GROWTH 55/14/17/15 AND % EMP GROWTH 106/-12/-06/13 [OLD LOGSUMS: HH GROWTH 66/12/10/12 AND % EMP GROWTH 105/-9/-02/07 (r16)]
 * OVERALL: more HHs in Big3/core
 * 3.20m HHs (so 230K fewer units) 
 * SLR 3ft, Earthquake 2035: _Hazards Models_
