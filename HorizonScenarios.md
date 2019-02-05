@@ -20,7 +20,7 @@ We can implement changing preferences in a few ways (most useful first):
 * HH pct of growth: 52/22/15/12 AND EMP: 58/24/14/4
 
 # Clean and Green (Scenario 1)
-* CURRENT BEST RUN % HH GROWTH 60/16/12/11 AND % EMP GROWTH 73/14/06/07
+* CURRENT BEST RUN % HH GROWTH 56/20/15/9 AND % EMP GROWTH 75/14/05/06 [OLD LOGSUMS: HH GROWTH 60/16/12/11 AND % EMP GROWTH 73/14/06/07]
 * CURRENT MODS: made dev proj more like 3, halved importance of regional dis in nrh, office near, lrt [halved bart1, zeroed out stanford, halved emb again] also elcm
 * OVERALL: more HHs in big 3/core, more emp in core/suburbs/exurbs) 
 * 4.04m HHs (so 610K more units)
