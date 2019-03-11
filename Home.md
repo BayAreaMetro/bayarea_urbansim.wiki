@@ -1,21 +1,22 @@
-# Exec Presentation Jan 29
+# UrbanSim 2.0 Workplan
 ### Overview
-* Have most factors covered: different control totals, varying preferences, hazards
-* Do not have logsums reflecting AVs yet
-* All scenarios use PBA40 policies such as PDA upzoning (and this drives a lot of what happens with all scenarios seeing a lot of PDA growth)
+* ttt
+### Model System
+* Baseyear 2015
+* Stochasticity/Volatility
+* Documentation
+* Calibration and Validation
 ### Households
-* Most areas grow somewhat by 2050 with Marin not so much
-* Big exceptions are from hazards: elimination of some units do to SLR; large loss of units in greater Hayward from the 2035 earthquake affects 2050 totals
-* C A number of areas approach central SF densities
-* R SF grows because of increasing urban prefs amidst slow pop growth; Eastbay declines from earthquake with little growth to drive recovery
-* B many area in around the Bay reach central SF residential densities
-### Employment
-* Most area grow by 2050 in all scenarios but some see employment declines in the suburbs with low growth and less retail
-* C SF CBD's dominance increases but Oakland area also gets a lot of jobs
-* R SF CDB solodifies role as dominant CBD
-* B jobs growth is widespread but SF retains dominance
+* Stickier neighborhood composition
+* More segmentation
+### Employees
+### Developer Model
+* Fees
+* City openness to development rating
+* Returns to Scale
 
-# Major Upgrade Areas
+
+# Upgrades to Date
 
 ### Conor
 * [Multiple Logsums](MultipleLogsums)
