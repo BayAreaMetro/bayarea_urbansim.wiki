@@ -3,6 +3,7 @@
 * ttt
 ### Model System
 * Baseyear 2015
+* Clean code
 * Stochasticity/Volatility
 * Documentation
 * Calibration and Validation
