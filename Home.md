@@ -10,6 +10,7 @@
 * Calibration and Validation
 ### Households
 * Solve old units removal problem
+* Complete UAL work on units, tenure, etc
 * Stickier neighborhood composition
 * More segmentation
 ### Employees
