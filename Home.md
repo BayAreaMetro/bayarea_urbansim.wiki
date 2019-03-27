@@ -1,8 +1,8 @@
 # UrbanSim 2.0 Workplan
 ### Overview
-* ttt
+* We want to add stability and clarity to the current code. Also, we will be pushed to add more features.
 ### Model System
-* Python 3
+* Python 3 (40 hours): convert bayarea_urbansim to python3. Must be timed with UDST core software
 * Baseyear 2015
 * Clean code
 * Stochasticity/Volatility
