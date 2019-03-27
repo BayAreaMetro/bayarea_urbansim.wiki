@@ -9,6 +9,7 @@
 * Documentation
 * Calibration and Validation
 ### Households
+* Solve old units removal problem
 * Stickier neighborhood composition
 * More segmentation
 ### Employees
