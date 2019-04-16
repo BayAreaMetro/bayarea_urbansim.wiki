@@ -1,7 +1,7 @@
 # Horizon Strategies Implemented by Urban Modeling Team ( [] is may not happen )
 * A-1 STREAMLINE ADU: use GIS to calculate how many could fit per city; multiply by expected city-level utilization rate; put final count in table; test to make sure it's happening
 * [A-2 USE PUBLIC LAND: ]
-* A-4: USE MALLS AND OFFICE PARKS:
+* A-4: USE MALLS AND OFFICE PARKS: refine development projects table with original shift in mind
 * [A-5 USE EXCESS PARKING: ]
 * A-7 ALLOW DIVERSE HOUSING AROUND STATIONS: GET NEW STATIONS FROM TRANSPORT AT END OF APRIL OR SO
 * A-8 RAISE TAXES FOR AFFORDABLE PRODUCTION AND PRESERVATION: ONLY IN CAG AND BTF
