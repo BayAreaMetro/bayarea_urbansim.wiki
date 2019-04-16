@@ -1,3 +1,8 @@
+# Horizon Strategies
+* A-1 STREAMLINE ADU: 
+* [A-2 USE PUBLIC LAND: ]
+* A-4: USE MALLS AND OFFICE PARKS:
+
 # UrbanSim 2.0 Workplan
 ### Overview
 * We want to add stability and clarity to the current code. Also, we will be pushed to add more features.
