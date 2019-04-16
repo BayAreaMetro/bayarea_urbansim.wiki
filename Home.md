@@ -10,10 +10,13 @@
 
 * D-6 INCREASE RENTER PROTECTIONS: decrease movement rate; can we break out by quartile?
 
-* H-4 DISASTER RECOVERY FINANCING: 
-* H-7 PARTIALLY ADAPT TO SLR: 
-* H-8 FULLY ADAPT TO SLR:  ONLY IN CAG AND BTF
-* H-9 EXPAMD SEISMIC/FIRE FINANCING: ONLY IN CAG AND BTF
+* H-4 DISASTER RECOVERY FINANCING: subsidize construction in hard hit earthquake areas through a bond
+
+* H-9 EXPAND SEISMIC/FIRE FINANCING (ONLY IN CAG AND BTF): set an explicit retrofitted flag that disallows earthquake destruction (but leave initial probabilities the same)
+
+* H-7 PARTIALLY ADAPT TO SLR: enter new parcel lookup with some losses eliminated
+* H-8 FULLY ADAPT TO SLR (ONLY IN CAG AND BTF): turn off model
+
 
 * H-2 REGIONAL MEASURE FOR PARKS, AG: ONLY IN CAG AND BTF
 
