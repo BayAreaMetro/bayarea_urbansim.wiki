@@ -17,9 +17,7 @@
 
 * H-2 REGIONAL MEASURE FOR PARKS, AG: ONLY IN CAG AND BTF
 
-* V-7 DECONCENTRATE JOBS: 
-
- 
+* V-7 DECONCENTRATE JOBS: put additional caps on central cities; decrease grp and incomes; increase incommute
 
 * [A-2 USE PUBLIC LAND: ]
 * [A-5 USE EXCESS PARKING: ]
