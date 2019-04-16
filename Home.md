@@ -18,12 +18,13 @@
 * H-8 FULLY ADAPT TO SLR (ONLY IN CAG AND BTF): turn off model
 
 
-* H-2 REGIONAL MEASURE FOR PARKS, AG: ONLY IN CAG AND BTF
+* H-2 REGIONAL MEASURE FOR PARKS, AG (ONLY IN CAG AND BTF): downzone ag land
 
 * V-7 DECONCENTRATE JOBS: put additional caps on central cities; decrease grp and incomes; increase incommute
 
 * [A-2 USE PUBLIC LAND: ]
 * [A-5 USE EXCESS PARKING: ]
+
 # UrbanSim 2.0 Workplan
 ### Overview
 * We want to add stability and clarity to the current code. Also, we will be pushed to add more features.
