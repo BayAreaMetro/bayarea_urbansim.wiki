@@ -1,8 +1,13 @@
-# Horizon Strategies
+# Horizon Strategies Implemented by Urban Modeling Team ( [] is may not happen )
 * A-1 STREAMLINE ADU: 
 * [A-2 USE PUBLIC LAND: ]
 * A-4: USE MALLS AND OFFICE PARKS:
-
+* [A-5 USE EXCESS PARKING: ]
+* A-7 ALLOW DIVERSE HOUSING AROUND STATIONS: 
+* A-8 RAISE TAXES FOR AFFORDABLE PRODUCTION AND PRESERVATION: ONLY IN CAG AND BTF
+* D-6
+* D-7
+* D-8 
 # UrbanSim 2.0 Workplan
 ### Overview
 * We want to add stability and clarity to the current code. Also, we will be pushed to add more features.
