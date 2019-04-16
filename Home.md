@@ -1,20 +1,28 @@
 # Horizon Strategies Implemented by Urban Modeling Team ( [] is may not happen )
 * A-1 STREAMLINE ADU: use GIS to calculate how many could fit per city; multiply by expected city-level utilization rate; put final count in table; test to make sure it's happening
-* [A-2 USE PUBLIC LAND: ]
 * A-4: USE MALLS AND OFFICE PARKS: refine development projects table with original shift in mind
-* [A-5 USE EXCESS PARKING: ]
-* A-7 ALLOW DIVERSE HOUSING AROUND STATIONS: GET NEW STATIONS FROM TRANSPORT AT END OF APRIL OR SO
+
+* V-1 EXPAND CONSTRUCTION WORKFORCES: decrease costs 3%
+* A-7 ALLOW DIVERSE HOUSING AROUND STATIONS: upzone TPAs GET NEW STATIONS FROM TRANSPORT AT END OF APRIL OR SO
+* D-8 ALLOW AFFORDABLE HOUSING IN AREAS OF HIGH OPPORTUNITY: what does this mean; what is the zone?
+* D-7 REQUIRE 20% OF ALL NEW HOUSING AFFORDABLE: set all cities to have 20% inclusionary; calc impact on affordability
 * A-8 RAISE TAXES FOR AFFORDABLE PRODUCTION AND PRESERVATION (ONLY IN CAG AND BTF): develop a split cost to allow more construction as a proxy for purchase/rehab; add to bond measure and test; incorporate tax impact into market-based affordability
-* D-6 INCREASE RENTER PROTECTIONS:
-* D-7 REQUIRE 20% OF ALL NEW HOUSING AFFORDABLE: 
-* D-8 ALLOW AFFORDABLE HOUSING IN AREAS OF HIGH OPPORTUNITY: 
+
+* D-6 INCREASE RENTER PROTECTIONS: decrease movement rate; can we break out by quartile?
+
 * H-4 DISASTER RECOVERY FINANCING: 
 * H-7 PARTIALLY ADAPT TO SLR: 
 * H-8 FULLY ADAPT TO SLR:  ONLY IN CAG AND BTF
 * H-9 EXPAMD SEISMIC/FIRE FINANCING: ONLY IN CAG AND BTF
+
 * H-2 REGIONAL MEASURE FOR PARKS, AG: ONLY IN CAG AND BTF
+
 * V-7 DECONCENTRATE JOBS: 
-* V-1 EXPAND CONSTRUCTION WORKFORCES: 
+
+ 
+
+* [A-2 USE PUBLIC LAND: ]
+* [A-5 USE EXCESS PARKING: ]
 # UrbanSim 2.0 Workplan
 ### Overview
 * We want to add stability and clarity to the current code. Also, we will be pushed to add more features.
