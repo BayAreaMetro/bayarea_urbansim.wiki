@@ -1,5 +1,5 @@
 # Horizon Strategies Implemented by Urban Modeling Team ( [] is may not happen )
-* A-1 STREAMLINE ADU: 
+* A-1 STREAMLINE ADU: use GIS to calculate how many could fit per city; multiply by expected city-level utilization rate; put final count in table; test to make sure it's happening
 * [A-2 USE PUBLIC LAND: ]
 * A-4: USE MALLS AND OFFICE PARKS:
 * [A-5 USE EXCESS PARKING: ]
