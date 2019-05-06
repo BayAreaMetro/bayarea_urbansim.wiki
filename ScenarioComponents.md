@@ -6,7 +6,7 @@ Existing pieces from PBA40:
 
 Newer flexible files: These files should exist in the "data" folder, and also be specified in settings.yaml
 * Control files: by scenario
- ** employment controls
+* * employment controls
  * household controls 
  * regional controls
  * regional demographic forecast
