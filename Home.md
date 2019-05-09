@@ -3,7 +3,7 @@
 * A-4: USE MALLS AND OFFICE PARKS: refine development projects table with original shift in mind
 
 * V-1 EXPAND CONSTRUCTION WORKFORCES: decrease costs 3%
-* A-7 ALLOW DIVERSE HOUSING AROUND STATIONS: upzone TPAs GET NEW STATIONS FROM TRANSPORT AT END OF APRIL OR SO
+* A-7 ALLOW DIVERSE HOUSING AROUND STATIONS: upzone TPAs, catalysts, hra (GET NEW STATIONS FROM TRANSPORT AT END OF APRIL OR SO
 * D-8 ALLOW AFFORDABLE HOUSING IN AREAS OF HIGH OPPORTUNITY: what does this mean; what is the zone?
 * D-7 REQUIRE 20% OF ALL NEW HOUSING AFFORDABLE: set all cities to have 20% inclusionary; calc impact on affordability
 * A-8 RAISE TAXES FOR AFFORDABLE PRODUCTION AND PRESERVATION (ONLY IN CAG AND BTF): develop a split cost to allow more construction as a proxy for purchase/rehab; add to bond measure and test; incorporate tax impact into market-based affordability
