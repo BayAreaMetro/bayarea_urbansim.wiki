@@ -1,3 +1,3 @@
 * HRA: mHRA / NA
-* TransitRich: VRich / selVRich / Rich / NA
+* TransitRich: VRich / srVRich / snaVRich / Rich / NA
 * ConnComm: Conn / NA
