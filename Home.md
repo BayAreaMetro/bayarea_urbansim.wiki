@@ -1,4 +1,6 @@
 # Horizon Strategies Implemented by Urban Modeling Team ( [] is may not happen )
+* [Change Horizon Zoning](HorizonRezone)
+
 * A-1 STREAMLINE ADU: use GIS to calculate how many could fit per city; multiply by expected city-level utilization rate; put final count in table; test to make sure it's happening
 * A-4: USE MALLS AND OFFICE PARKS: refine development projects table with original shift in mind
 
