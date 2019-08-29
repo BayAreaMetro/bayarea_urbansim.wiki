@@ -1,35 +1,11 @@
-# 
-# UrbanSim 2.0 Workplan
-### Overview
-* We want to add stability and clarity to the current code. Also, we will be pushed to add more features.
-### Model System
-* Python 3 (40 hours): convert bayarea_urbansim to python3. Must be timed with UDST core software
-* Baseyear 2015
-* Clean code
-* Stochasticity/Volatility
-* Documentation
-* Calibration and Validation
-### Households
-* Solve old units removal problem
-* Complete UAL work on units, tenure, etc
-* Stickier neighborhood composition
-* More segmentation
-### Employees
-### Developer Model
-* Fees
-* City openness to development rating
-* Returns to Scale
+# Bay Area UrbanSim
 
------------------------------------
 
-# Upgrades to Date
 
-### Conor
+## Upgrades to Date
+
 * [Multiple Logsums](MultipleLogsums)
 * [Move More Stuff into Scenario Framework](ScenarioFrameAdds)
-* [Allow Minimum Density Requirement](MinimumDensities)
------------------------------------
-### Other
 * [Things that can be set for a particular scenario](ScenarioLevers)
 * [New Residential Hedonic](HedonicTwo)
 * [BAUS1 TM1PT5 Compatibility](BAUS1TM1PT5)
