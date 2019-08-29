@@ -1,5 +1,6 @@
 # Bay Area UrbanSim
-[UsersGuide]
+[[UsersGuide]] Bay Area UrbanSim Users Guide
+
 
 
 ## Upgrades to Date
