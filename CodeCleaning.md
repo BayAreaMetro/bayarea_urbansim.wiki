@@ -7,17 +7,18 @@
 * hazards.yaml
 2. Subdivide data directory
 * /data (i.e., still at the top level): README.md, 
+* /data/baseyear: baseyear_taz_controls.csv, county_forecast_inputs.csv, deed_restricted_zone_totals.csv, 
 * /data/accessibility: all AccessibilityMarkets files, all mandatoryAccessibility files, all nonMandatoryAccessibiity files, logsums.csv(is this still in use?)
 * /data/hazards: parcel_tract_xwalk.csv, all slr files, tract_damage_earthquale.csv
 * /data/policies: all zoning_mods files, vmt_fee_zonecats.csv, abag_targets.csv, rhna_by_juris.csv
-* /data/control_totals/: all employment_controls files, all household_controls files, all regional_controls files, all regional_demographic_forecast files, 
+* /data/control_totals/: all employment_controls files, all household_controls files, all regional_controls files, all regional_demographic_forecast files, county_employment_forecast.csv
 3. Preprocessing
 * Modify building type look up (https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L308) so it take detailed two letter codes and turns them into simple two letter codes. Use the lookup table at https://github.com/BayAreaMetro/petrale/blob/master/incoming/dv_buildings_det_type_lu.csv . Incoming codes will be detailed_building_type in first column and want to change to last column "old" for consistency
 * Note the suggested tests maybe Clint could do these? https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L354
 ## To Drop (or move to snippets folder in /scrips
 1. Preprocessing
 * move_jobs_from_portola_to_san_mateo_county
-
+* household_building_id_overrides.csv ???
 ## Zero Out
 * correct_base_year_vacancies: want this to do nothing but may be need later (https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L182)
 ## Keep Eye on While Updating Baseyear
