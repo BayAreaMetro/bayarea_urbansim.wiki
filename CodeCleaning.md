@@ -6,10 +6,13 @@
 * policy.yaml
 * hazards.yaml
 2. Subdivide data directory
-
+3. Preprocessing
+* Modify building type look up (https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L308) so it take detailed two letter codes and turns them into simple two letter codes
 ## To Drop (or move to snippets folder in /scrips
 1. Preprocessing
 * move_jobs_from_portola_to_san_mateo_county
 
+## Zero Out
+* correct_base_year_vacancies: want this to do nothing but may be need later (https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L182)
 ## Keep Eye on While Updating Baseyear
 * extra four households added (https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L131) 
