@@ -1,7 +1,9 @@
 # Bay Area UrbanSim
-* [[UsersGuide]] Bay Area UrbanSim Users Guide
-* [[Development]]
-* [[Projects]]
+
+## Current Work
+* [Code Cleaning](CodeCleaning)
+
+
 
 
 ## Upgrades to Date
