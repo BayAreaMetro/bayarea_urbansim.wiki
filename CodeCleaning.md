@@ -2,7 +2,7 @@
 
 ## Cleaning
 * Build separate settings files:
-** settings.yaml
+- settings.yaml
 * Subdivide data directory
 
 ## To Drop
