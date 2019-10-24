@@ -1,9 +1,9 @@
 # Code Cleaning
 
 ## Cleaning
-1 Build separate settings files:
+1. Build separate settings files:
 * settings.yaml
-2 Subdivide data directory
+2. Subdivide data directory
 
 ## To Drop
 
