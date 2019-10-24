@@ -3,8 +3,9 @@
 ## Cleaning
 1. Build separate settings files:
 * settings.yaml
+* scenarios.yaml: scen definition, (maybe not much else yet)
 * policy.yaml
-* hazards.yaml
+* hazards.yaml (everything on hazards and hazards policy)
 2. Subdivide data directory
 * /data (i.e., still at the top level): README.md, 
 * /data/baseyear: baseyear_taz_controls.csv, county_forecast_inputs.csv, deed_restricted_zone_totals.csv, juris_controls.csv (used for overrride, may drop), taz_forecast_inputs.csv, taz2_foreacast_inputs.csv
