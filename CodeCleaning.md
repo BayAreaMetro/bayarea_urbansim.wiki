@@ -21,7 +21,10 @@
 * Return to varied scenarios once bug is fixed
 * Fill in missing data ie "city"
 * Create multiple files, or make source of project clear within single file
-5. Overlapping code
+5. Overlapping code - clean or edit
+* sqft per employee
+* developer profit margin/cap rate
+* household relocation rates (and maybe employee?)
 
 ## Preprocessing
 ### To Edit
