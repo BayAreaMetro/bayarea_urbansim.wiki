@@ -13,14 +13,15 @@
 * /data/hazards: parcel_tract_xwalk.csv, all slr files, tract_damage_earthquale.csv
 * /data/policies: all zoning_mods files, vmt_fee_zonecats.csv, abag_targets.csv, rhna_by_juris.csv
 * /data/control_totals/: all employment_controls files, all household_controls files, all regional_controls files, all regional_demographic_forecast files, county_employment_forecast.csv, zone_forecast_inputs.csv, maz_forecast_inputs.csv
-3. Scenarios
+3. Scenarios 
 * Remove scenario settings from model logic
 * Remove scenario numbers from model logic (variables okay)
 4. Clean up development projects csv/xls
 * Assess duplicate projects (verify how they're treated)
 * Return to varied scenarios once bug is fixed
-* Fill in missing data ie city
+* Fill in missing data ie "city"
 * Create multiple files, or make source of project clear within single file
+5. Overlapping code
 
 ## Preprocessing
 ### To Edit
