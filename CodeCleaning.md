@@ -28,9 +28,9 @@
 ### To Drop (or move to snippets folder in /scripts
 * move_jobs_from_portola_to_san_mateo_county
 * household_building_id_overrides.csv ???
-## To Zero Out
+### To Zero Out
 * correct_base_year_vacancies: want this to do nothing but may be need later (https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L182)
-# To Add
+### To Add
 * Note the suggested tests maybe Clint could do these? https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L354
-## Keep Eye on While Updating Baseyear
+### Keep Eye on While Updating Baseyear
 * extra four households added (https://github.com/BayAreaMetro/bayarea_urbansim/blob/54a797b3a23e50bb656998f85b59a0fec1bad0a6/baus/preprocessing.py#L131) 
