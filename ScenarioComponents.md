@@ -28,4 +28,5 @@ Policies: Set in settings.yaml, a combination of PBA40 and Horizon/Strategies
 * Parking requirements in PDAs
 * Parking requirements due to AVs
 * VMT fees, by type
+* Housing development cost reduction
 * Any new Strategies policies
