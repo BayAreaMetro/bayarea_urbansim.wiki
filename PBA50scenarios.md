@@ -20,7 +20,7 @@
 * Uses Blueprint Plus Fix It First logsums (very similar to s21 logsums)
 * Uses s22 zoning modifications: same as s21
 * Adds/modifies these strategies:
-- adds incubator strategy
+     1. adds incubator strategy
 
 ## s23: Blueprint Plus Crossing
 * This is the higher funding scenario with the New Transbay Crossing
