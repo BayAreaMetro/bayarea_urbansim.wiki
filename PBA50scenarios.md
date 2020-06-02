@@ -8,9 +8,9 @@
 * Has almost all strategies in
 
 ## s20: Baseline for PBA50 (so the lower HH count without policy change)
-* This is the "baseline" scenario in the sense that it doesn't have any pba50 change and so it also has far lower control totals
+* This is the "baseline" scenario in the sense that it doesn't have any pba50 changes and so it also has far lower control totals
 * Uses s20 control total files (these are minus the additional units built bc of housing policy in pba50)
-* Uses Baeline logsums (less congestion than other?)
+* Uses Baseline logsums (somewhat less congestion than others?)
 * Uses s20 zoning modifications: these are minimal in that the do typical No Project treatment (UGB, upzoning within) but may also need UGB expansion to fit control totals
 * Has no new strategies from PBA50 
 
