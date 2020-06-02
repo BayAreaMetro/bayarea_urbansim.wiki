@@ -19,11 +19,13 @@
 * Uses s22 control total files
 * Uses Blueprint Plus Fix It First logsums (very similar to s21 logsums)
 * Uses s22 zoning modifications: same as s21
-* Adds/modifies these strategies:
+* Adds/modifies these strategies (working off of s210:
      1. adds incubator strategy
+     2. increases size of affordable housing fund
+     3. more slr protection
 
 ## s23: Blueprint Plus Crossing
-* This is the higher funding scenario with the New Transbay Crossing
+* This is the higher funding scenario plus the New Transbay Crossing
 * Uses s23 control total files
 * Uses Blueprint Plus Crossing logsums (moderately different from other scenarios)
 * Uses s23 zoning modifications: slightly higher upzoning than s21 and s22 at a few new/upgraded stations
