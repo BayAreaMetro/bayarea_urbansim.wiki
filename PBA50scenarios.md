@@ -7,7 +7,7 @@
 * Uses s21 zoning modifications: major upzoning in all growth geogs
 * Has almost all strategies in
 
-## s20: Baseline for PBA50 (so the lower HH count without policy change)
+## s20: Baseline for PBA50
 * This is the "baseline" scenario in the sense that it doesn't have any pba50 changes and so it also has far lower control totals
 * Uses s20 control total files (these are minus the additional units built bc of housing policy in pba50)
 * Uses Baseline logsums (somewhat less congestion than others?)
