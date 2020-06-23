@@ -30,3 +30,7 @@
 * Uses Blueprint Plus Crossing logsums (moderately different from other scenarios)
 * Uses s23 zoning modifications: slightly higher upzoning than s21 and s22 at a few new/upgraded stations
 * Same strategies as s22
+
+## s24: Final Blueprint
+* Builds off of s23
+* Includes both error correction and policy modifications
