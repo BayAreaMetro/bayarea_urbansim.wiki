@@ -21,7 +21,7 @@
 	* Plan strategies are organized by scenario, with a [scenario handler](https://github.com/BayAreaMetro/bayarea_urbansim/blob/347fea11576a1f448f4056ffb143c4c4e4aadaa4/configs/policy.yaml#L18) at the top.
 	* Inclusionary rate is set at certain geographic level: 
 		* PBA40 and Horizon: inclusionary percentage by [jurisdiction](https://github.com/BayAreaMetro/bayarea_urbansim/blob/347fea11576a1f448f4056ffb143c4c4e4aadaa4/configs/policy.yaml#L233). 
-		* Draft Blueprint: inclusionary percentage by ['pba50chcat'](https://github.com/BayAreaMetro/bayarea_urbansim/blob/347fea11576a1f448f4056ffb143c4c4e4aadaa4/configs/policy.yaml#L1136) (i.e. the combination of several growth geography strategies, GG, TRA, PPA, etc.). 
+		* Draft Blueprint: inclusionary percentage by [pba50chcat](https://github.com/BayAreaMetro/bayarea_urbansim/blob/347fea11576a1f448f4056ffb143c4c4e4aadaa4/configs/policy.yaml#L1136) (i.e. the combination of several growth geography strategies, GG, TRA, PPA, etc.). 
 		* Final Blueprint: inclusionary percentage by [fbpchcat](https://github.com/BayAreaMetro/bayarea_urbansim/pull/236/files#diff-0b50f0cbfb63780ba72d551f45920497R1429).
 * Coding notes:
 	* [datasources.py](https://github.com/BayAreaMetro/bayarea_urbansim/blob/347fea11576a1f448f4056ffb143c4c4e4aadaa4/baus/datasources.py#L134) reads inclusionary strategy input and maps it to parcels using the corresponding field: PBA40 and Horizon uses ['jurisdiction'](https://github.com/BayAreaMetro/bayarea_urbansim/blob/347fea11576a1f448f4056ffb143c4c4e4aadaa4/baus/datasources.py#L155), Draft Blueprint uses ['pba50chcat'](https://github.com/BayAreaMetro/bayarea_urbansim/blob/347fea11576a1f448f4056ffb143c4c4e4aadaa4/baus/datasources.py#L145), Final Blueprint uses 'fbpchcat'.
