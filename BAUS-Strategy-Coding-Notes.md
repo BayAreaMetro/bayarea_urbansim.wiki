@@ -18,7 +18,7 @@
 #### Affordable Housing Fund- Preservation
 * Selects buildings to spend preservation funding on, by marking them as deed restricted units. The selection is not tied to price, and housing cost is calculated off model. 
 	* The buildings are randomly selected based on the total number of buildings to preserve within a geography which are set [here](https://github.com/BayAreaMetro/bayarea_urbansim/blob/develop/configs/policy.yaml#L2026). 
-	* The "deed restricted" column is updated in the residential units table, which is used to filter units in the household location choice models and assign Q1 households to deed restricted units. The "deed restricted units" and "preserved units" columns are updated in the buildings table. 
+	* The "deed restricted" column is updated in the residential units table, which is used to filter units in the household location choice models and assign Q1 households to deed restricted units. The "deed restricted units" and "preserved units" columns are updated in the buildings table. [These occur here](https://github.com/BayAreaMetro/bayarea_urbansim/blob/develop/baus/subsidies.py#L126)
 * In some cases, a Q1 household will already occupy a newly preserved unit. If that household moves, only another Q1 will be able to move in. In other cases, a non-Q1 household will occupy a newly preserved unit, and a Q1 household is only able to enter if and when that household moves out. 
 
 #### Inclusionary Zoning
