@@ -15,6 +15,15 @@
 	* Update scenario handlers to scenario-specific strategies in [policy.yaml, e.g. inclusionary zoning](https://github.com/BayAreaMetro/bayarea_urbansim/blob/4a477ebf2e18222742fef9653d1eb9f0b1b02dc8/configs/policy.yaml#L14).  
 
 ### Strategies
+
+### Strategies
+
+#### Deed-Restricted Units notes
+* Deed-restricted units can now come from many sources. As of Final Blueprint, those sources are:
+	* DR = base year DR + pipeline DR + public lands (added via pipeline) + subsidized (production) + preserved + inclusionary
+* Pipeline units cannot be redeveloped, other deed-restricted units can if or when the building is more than 20 years old. 
+* In the household location choice models, only Q1 households can enter DR units. However, if the model can't find enough Q1 households for the DR units (due to modeling reasons or over-supply) non-Q1 households are able to enter. 
+
 #### Affordable Housing Fund- Preservation
 * Selects buildings to spend preservation funding on, by marking them as deed restricted units. The selection is not tied to price, and housing cost is calculated off model. 
 	* The buildings are randomly selected based on the total number of buildings to preserve within a geography which are set [here](https://github.com/BayAreaMetro/bayarea_urbansim/blob/develop/configs/policy.yaml#L2026). 
