@@ -1,6 +1,6 @@
 # Plan Bay Area 2050 EIR Alternatives
 
-## 24: Final Blueprint **Other Alternatives build off of this**
+## 24: Final Blueprint: **Other Alternatives build off of this**
 ## 20: Baseline Low
 * Low regional controls (ie no reverse arrow)
 * No policies added for the Plan (but does keep current inclusionary etc)
