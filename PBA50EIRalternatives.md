@@ -5,28 +5,33 @@
 * Low regional controls (ie no reverse arrow)
 * dev proj includes non-strategy events ONLY (so has manual, bas_bp_new, basis, cs, rf)
 * logsum is TM NP
+* allows slr? or no?
 * No policies added for the Plan (but does keep current inclusionary etc)
 
 ## 25: Baseline High
 * same as s24 regional controls but in own folder in the regional directory
 * dev proj includes non-strategy events ONLY (so has manual, bas_bp_new, basis, cs, rf)
 * logsum is TM NP
+* allows slr? or no?
 * No policies added for the Plan (but does keep current inclusionary etc)
 
 ## 26: Alt1 Minimize
 * same as s24 regional controls but in own folder in the regional directory
 * dev proj includes non-strategy events and these additional events: 
 * logsum is FBP unless we decide to customize it for this alt
+* allows slr? or no?
 * policy modifications from s24: 
 
 ## 27: Alt2 Avoid
 * same as s24 regional controls but in own folder in the regional directory
 * dev proj includes non-strategy events and these additional events:
 * logsum is FBP unless we decide to customize it for this alt
+* allows slr? or no?
 * policy modifications from s24: 
 
 ## 28: Alt3 TBA
 * same as s24 regional controls but in own folder in the regional directory
 * dev proj includes non-strategy events and these additional events:
 * logsum is FBP unless we decide to customize it for this alt
+* allows slr? or no?
 * policy modifications from s24: 
