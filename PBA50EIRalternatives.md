@@ -8,14 +8,14 @@ also air quality
 
 
 ## 24: Final Blueprint: **Other Alternatives build off of this**
-## 20: Baseline Low
+## 20: Baseline Low (if needed)
 * Low regional controls (ie no reverse arrow)
 * dev proj includes non-strategy events ONLY (so has manual, bas_bp_new, basis, cs, rf)
 * logsum is TM NP
 * allows slr? or no?
 * No policies added for the Plan (but does keep current inclusionary etc)
 
-## 25: Baseline High
+## 25: Baseline High (likely NP)
 * same as s24 regional controls but in own folder in the regional directory
 * dev proj includes non-strategy events ONLY (so has manual, bas_bp_new, basis, cs, rf)
 * logsum is TM NP
