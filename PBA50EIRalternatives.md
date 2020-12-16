@@ -19,8 +19,8 @@ also air quality
 * FBP regional controls but w/o UBI
 * dev proj includes non-strategy events ONLY (so has manual, bas_bp_new, basis, cs, rf)
 * logsum is TM NP
-* allows slr? or no?
-* No policies added for the Plan (but does keep current inclusionary etc)
+* slr with select (expected) protection
+* No policies added for the Plan (but does keep current inclusionary, development caps, SB-743)
 
 ## 26: Alt1 Minimize
 * FBP regional controls but w/o UBI
