@@ -27,10 +27,10 @@ also air quality
 * tighter ugb: no greenfield
 * upzone: TRA1+, TRA1, TRA2+, TRA2
 * dev proj includes non-strategy events and these additional events: 
-* logsum is FBP unless we decide to customize it for this alt
 * allows slr? or no?
 * policy modifications from s24: ISR
 * TRANSP: increase VTA LRT frequency? 
+* logsum reflect higher freq
 
 ## 27: Alt2 Avoid
 * FBP regional controls but w/o UBI
