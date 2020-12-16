@@ -24,7 +24,7 @@ also air quality
 
 ## 26: Alt1 Minimize
 * FBP regional controls but w/o UBI
-* tighter ugb
+* tighter ugb: no greenfield
 * upzone: TRA1+, TRA1, TRA2+, TRA2
 * dev proj includes non-strategy events and these additional events: 
 * logsum is FBP unless we decide to customize it for this alt
