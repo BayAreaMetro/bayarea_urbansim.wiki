@@ -39,7 +39,7 @@ also air quality
 * allows slr? or no?
 * policy modifications from s24: 
 
-## 28: Alt3 TBA (suburban)
+## 28: Alt3 TBA (suburban esp jobs)
 * FBP regional controls but w/o UBI
 * dev proj includes non-strategy events and these additional events:
 * logsum is FBP unless we decide to customize it for this alt
