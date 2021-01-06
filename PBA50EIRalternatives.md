@@ -22,7 +22,7 @@ also air quality
 * slr with select (expected) protection
 * No policies added for the Plan (but does keep current inclusionary, development caps, SB-743)
 
-## 26: Alt1 Minimize
+## 26: Alt1 Minimize (urban)
 * FBP regional controls but w/o UBI
 * tighter ugb: no greenfield
 * upzone: TRA1+, TRA1, TRA2+, TRA2
@@ -32,14 +32,14 @@ also air quality
 * TRANSP: increase VTA LRT frequency? 
 * logsum reflect higher freq
 
-## 27: Alt2 Avoid
+## 27: Alt2 Avoid (no greenfield)
 * FBP regional controls but w/o UBI
 * dev proj includes non-strategy events and these additional events:
 * logsum is FBP unless we decide to customize it for this alt
 * allows slr? or no?
 * policy modifications from s24: 
 
-## 28: Alt3 TBA
+## 28: Alt3 TBA (suburban)
 * FBP regional controls but w/o UBI
 * dev proj includes non-strategy events and these additional events:
 * logsum is FBP unless we decide to customize it for this alt
