@@ -41,8 +41,10 @@ also air quality
 
 ## 28: Alt3 Strong Regional Centers (suburban esp jobs)
 * FBP regional controls but w/o UBI
-* dev proj includes non-strategy events and these additional events: opps sites on malls/business parks and public land that are in OUTSIDE of sfr, smt, and scl counties
+* dev proj includes non-strategy events only
 * logsum is FBP unless we decide to customize it for this alt
 * allows slr to occur
 * policy modifications from s24: 
-- increase FAR and allow office near major transit outside of sfr, smt, and scl
+1) increase FAR and allow office near major transit outside of sfr, smt, and scl
+2) increase subsidy for office construction in FBP to move more growth inland
+3) 
