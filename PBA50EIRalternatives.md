@@ -14,9 +14,10 @@
 * upzone: TRA1+, TRA1, TRA2+, TRA2
 * dev proj includes non-strategy events and these additional events: select transit transfer centers
 * prevents SLR
-* policy modifications from s24:
 * TRANSP: increase VTA LRT frequency? 
 * logsum reflect higher freq
+* policy modifications from s24:
+1) res? isr from pba40
 
 ## 27: Alt2 Avoiding Environmental Damage
 * Elly is point person
@@ -27,7 +28,7 @@
 * logsum is FBP unless we decide to customize it for this alt
 * prevents SLR????
 * policy modifications from s24: 
-1) ISR from PBA40
+1) Office ISR from PBA40
 2)
 
 ## 28: Alt3 Strong Regional Employment Centers
