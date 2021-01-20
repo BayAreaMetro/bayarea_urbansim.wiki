@@ -1,10 +1,4 @@
 # Plan Bay Area 2050 EIR Alternatives
-### overall notes
-final blue print as starting point
-
-reduce physical footprint
-less parcels
-also air quality
 
 ## 25: No Project
 * FBP regional controls but w/o UBI
@@ -28,7 +22,7 @@ also air quality
 * Elly is point person
 * FBP regional controls but w/o UBI
 * all growth must be within incorporated areas (i.e., exp zone = IN)
-* upzone: 
+* upzone: set up your own system working from FBP
 * dev proj includes non-strategy events only
 * logsum is FBP unless we decide to customize it for this alt
 * prevents SLR????
