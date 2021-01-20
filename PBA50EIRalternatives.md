@@ -23,6 +23,7 @@ also air quality
 * No policies added for the Plan (but does keep current inclusionary, development caps, SB-743)
 
 ## 26: Alt1 Minimize (urban)
+* Mike is point person
 * FBP regional controls but w/o UBI
 * tighter ugb: no greenfield
 * upzone: TRA1+, TRA1, TRA2+, TRA2
@@ -33,6 +34,7 @@ also air quality
 * logsum reflect higher freq
 
 ## 27: Alt2 Avoid (no greenfield)
+* Elly is point person
 * FBP regional controls but w/o UBI
 * dev proj includes non-strategy events and these additional events:
 * logsum is FBP unless we decide to customize it for this alt
@@ -40,6 +42,7 @@ also air quality
 * policy modifications from s24: 
 
 ## 28: Alt3 Strong Regional Centers (suburban esp jobs)
+* Bobby is point person
 * FBP regional controls but w/o UBI
 * dev proj includes non-strategy events only
 * logsum is FBP unless we decide to customize it for this alt
