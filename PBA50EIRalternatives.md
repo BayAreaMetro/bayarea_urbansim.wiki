@@ -7,18 +7,18 @@
 * slr with select (expected) protection
 * No policies added for the Plan (but does keep current inclusionary, development caps, SB-743)
 
-## 26: Alt1 Minimize (urban)
+## 26: Alt1 Minimize Damage Through Highly Focused Developement
 * Mike is point person
 * FBP regional controls but w/o UBI
 * tighter ugb: no greenfield
 * upzone: TRA1+, TRA1, TRA2+, TRA2
-* dev proj includes non-strategy events and these additional events: 
-* allows slr? or no?
-* policy modifications from s24: ISR
+* dev proj includes non-strategy events and these additional events: select transit transfer centers
+* prevents SLR
+* policy modifications from s24:
 * TRANSP: increase VTA LRT frequency? 
 * logsum reflect higher freq
 
-## 27: Alt2 Avoid (no greenfield)
+## 27: Alt2 Avoiding Environmental Damage
 * Elly is point person
 * FBP regional controls but w/o UBI
 * all growth must be within incorporated areas (i.e., exp zone = IN)
@@ -27,7 +27,7 @@
 * logsum is FBP unless we decide to customize it for this alt
 * prevents SLR????
 * policy modifications from s24: 
-1)
+1) ISR from PBA40
 2)
 
 ## 28: Alt3 Strong Regional Employment Centers
@@ -39,5 +39,5 @@
 * prevents slr???
 * policy modifications from s24: 
 1) increase FAR and allow office near major transit NOIT IN sfr, smt, and scl
-2) increase subsidy for office construction in FBP to move more growth inland
-3) ???
+2) increased subsidy for office construction to move more growth inland
+3) more money for incubators
