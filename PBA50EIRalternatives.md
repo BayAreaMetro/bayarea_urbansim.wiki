@@ -18,6 +18,8 @@
 * logsum reflect higher freq
 * policy modifications from s24:
 1) res? isr from pba40
+2) drops some OF caps
+3) land value tax
 
 ## 27: Alt2 Avoiding Environmental Damage
 * Elly is point person
