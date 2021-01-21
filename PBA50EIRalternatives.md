@@ -44,3 +44,15 @@
 1) increase FAR and allow office near major transit NOIT IN sfr, smt, and scl
 2) increased subsidy for office construction to move more growth inland
 3) more money for incubators
+
+## 29: Alt4
+* Yuqi is point person
+* FBP regional controls but w/o UBI
+* ugb?
+* upzone: set up your own system working from FBP
+* dev proj includes non-strategy event; oppsites?
+* logsum is FBP unless we decide to customize it for this alt
+* prevents SLR????
+* policy modifications from s24: 
+1) Office ISR from PBA40
+2)
