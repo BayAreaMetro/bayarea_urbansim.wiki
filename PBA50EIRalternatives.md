@@ -21,7 +21,7 @@
 2) drops some OF caps
 3) land value tax
 
-## 27: Alt2 Avoiding Environmental Damage
+## 27: Avoiding Environmental Damage
 * Elly is point person
 * FBP regional controls but w/o UBI
 * all growth must be within incorporated areas (i.e., exp zone = IN)
@@ -33,19 +33,21 @@
 1) Office ISR from PBA40
 2)
 
-## 28: Alt3 Strong Regional Employment Centers
+## 28: Alt2 Regional Opportunities
 * Bobby is point person
 * FBP regional controls but w/o UBI
 * no UGBs but no upzoning of expansion areas
 * dev proj includes non-strategy events; some of the malls/business parks NOT IN sfr, smt, scl
-* logsum is FBP unless we decide to customize it for this alt
+* change upzoning for more in HRA and less in Communities of Concern
+* Shift transport investments to VMT-reducing suburban rail and strong buses 
+* logsum is redone to reflect suburban investment 
 * prevents slr???
 * policy modifications from s24: 
 1) increase FAR and allow office near major transit NOIT IN sfr, smt, and scl
 2) increased subsidy for office construction to move more growth inland
 3) more money for incubators
 
-## 29: Alt4
+## 29:
 * Yuqi is point person
 * FBP regional controls but w/o UBI
 * ugb?
