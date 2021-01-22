@@ -36,15 +36,19 @@
 ## 28: Alt2 Regional Opportunities
 * Bobby is point person
 * FBP regional controls but w/o UBI
-* no UGBs but no upzoning of expansion areas
+* yes UGB and yes upzone in expansion
 * dev proj includes non-strategy events; some of the malls/business parks with best vmt
+* try public land projects outside Cocs
 * change upzoning for more in HRA and less in Communities of Concern
 * Shift transport investments to VMT-reducing suburban rail and strong buses 
 * logsum is redone to reflect suburban investment 
-* prevents slr???
+* prevents slr
+
 * policy modifications from s24: 
+1) modified strategy-led dev proj events
+2) more intense upzone in HRAs and less in CoCs
 1) increase FAR and allow office near major transit NOIT IN sfr, smt, and scl
-2) increased subsidy for office construction to move more growth inland
+2) increased subsidy for office construction to move more growth to suburban areas with good VMTs
 3) more money for incubators
 
 ## 29:
