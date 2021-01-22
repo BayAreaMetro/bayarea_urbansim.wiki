@@ -37,7 +37,7 @@
 * Bobby is point person
 * FBP regional controls but w/o UBI
 * no UGBs but no upzoning of expansion areas
-* dev proj includes non-strategy events; some of the malls/business parks NOT IN sfr, smt, scl
+* dev proj includes non-strategy events; some of the malls/business parks with best vmt
 * change upzoning for more in HRA and less in Communities of Concern
 * Shift transport investments to VMT-reducing suburban rail and strong buses 
 * logsum is redone to reflect suburban investment 
