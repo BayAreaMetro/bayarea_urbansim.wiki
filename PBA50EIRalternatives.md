@@ -14,7 +14,7 @@
 * upzone: TRA1+, TRA1, TRA2+, TRA2
 * dev proj includes non-strategy events and these additional events: select transit transfer centers
 * prevents SLR
-* TRANSP: increase VTA LRT frequency? 
+* TRANSP: increase VTA LRT, BRT; caltrain, bart frequency? 
 * logsum reflect higher freq
 * policy modifications from s24:
 1) res? isr from pba40
@@ -40,7 +40,7 @@
 * dev proj includes non-strategy events; some of the malls/business parks with best vmt
 * try public land projects outside Cocs
 * change upzoning for more in HRA and less in Communities of Concern
-* Shift transport investments to VMT-reducing suburban rail and strong buses 
+* Shift transport investments to VMT-reducing suburban rail and strong buses; make HRAs 15-minute or less 
 * logsum is redone to reflect suburban investment 
 * prevents slr
 
