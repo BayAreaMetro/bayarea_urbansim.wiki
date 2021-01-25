@@ -13,12 +13,12 @@
 * tighter ugb: no greenfield
 * upzone: TRA1+, TRA1, TRA2+, TRA2 in tiered fashion:
 1) Tier 1: Emb-CivCtr, S Bruno, Millbrae, Mountain View-Milpitas, S Clara, Diridon, Bay Fair, S Leandro, 12th St, 19 St, MacArthur, W Oakland, Richmond BART
-2) Tier 2: SFO City, All San Jose Caltrain, All Baby Bulleit, All SF BART, All San Jose BART, Doolittle City, All other EB BART, SMART Santa RosaX3, SMART Civic Center, Any CENTRAL high quality transit intersection (CENTRAL is sfr, Daly City, South City, San Bruno, Millbrae, Palo Alto, Mtn View, Sunnyvale, S Clara, San Jose, Milpitas Fremont, Hayard, S Leandro, Oakland, Eville, Berkeley, El Cerrito, Richmond)
+2) Tier 2: SFO City, All San Jose Caltrain, All Baby Bullit, All SF BART, All San Jose BART, Doolittle City, All other EB BART, SMART Santa RosaX3, SMART Civic Center, Any CENTRAL high quality transit intersection (CENTRAL is sfr, Daly City, South City, San Bruno, Millbrae, Palo Alto, Mtn View, Sunnyvale, S Clara, San Jose, Milpitas Fremont, Hayard, S Leandro, Oakland, Eville, Berkeley, El Cerrito, Richmond)
 3) Tier 3: Remaing Caltrain and SMART, remaining CENTRAL high quality
 4) Tier 4: high quality in son, mar, San Mateo, Redwood City, Dublin, Pleasanton, Concord-Orinda, sol, nap, 
-* dev proj includes non-strategy events and these additional events: select transit transfer centers
+* dev proj includes non-strategy events and these additional events: select transit transfer centers (Caltrain yard, tanforan(sfo?), hillsdale, stanford, mtvview=milpitas, fremont, bay fair, all oakland, el cerrito, richmond, (all bart pkg?)
 * prevents SLR
-* TRANSP: increase VTA LRT, BRT; caltrain, bart frequency? 
+* TRANSP: increase VTA LRT, BRT; caltrain, bart frequency?
 * logsum reflect higher freq
 * policy modifications from s24:
 1) res? isr from pba40
