@@ -42,7 +42,6 @@
 * FBP regional controls but w/o UBI
 * yes UGB and yes upzone in expansion
 * dev proj includes non-strategy events; some of the malls/business parks with best vmt
-* try public land projects outside Cocs
 * change upzoning for more in HRA and less in Communities of Concern
 * Shift transport investments to VMT-reducing suburban rail and strong buses; make HRAs 15-minute or less 
 * logsum is redone to reflect suburban investment 
