@@ -63,16 +63,6 @@
 * Shift transport investments to VMT-reducing suburban rail and strong buses; make HRAs 15-minute or less 
 * logsum is redone to reflect suburban investment 
 * prevents slr
- 
-EIR Alt2 Draft Land Use Strategy Changes:
-* H2 – shift affordable housing preservation strategy to COCs
-* H3 – eliminate lower-level of upzoning for single-family home parcels; increase upzoning in HRAs, decrease upzoning in non-HRAs; exempt all COCs from upzoning
-* H4 – shift affordable housing production to HRAs
-* H6/H8 – eliminate mall/public land projects outside of high-resource areas
-* New Economy Strategy – cap office development in all cities with jobs-housing ratio greater than 2 (originally studied in Horizon)
-* Logsums should be updated to reflect transportation strategy changes
-* Growth geography categories should be updated to reflect transportation strategy changes
-* All other strategies remain same as Blueprint
 
 ## 29:
 * Yuqi is point person
