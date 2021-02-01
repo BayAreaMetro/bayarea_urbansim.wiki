@@ -28,6 +28,8 @@
 * TRANSP: increase VTA LRT, BRT; caltrain, bart frequency?
 
 ## 28: Alt2 Regional Opportunities
+* Bobby is point person
+* FBP regional controls but w/o UBI
 * H2 – shift affordable housing preservation strategy to COCs
 * H3 – eliminate lower-level of upzoning for single-family home parcels; increase upzoning in HRAs, decrease upzoning in non-HRAs; exempt all COCs from upzoning
 * H4 – shift affordable housing production to HRAs
@@ -37,11 +39,6 @@
 * Growth geography categories should be updated to reflect transportation strategy changes
 * All other strategies remain same as Blueprint
 * ----------
-* Bobby is point person
-* FBP regional controls but w/o UBI
-* yes UGB and yes upzone in expansion
-* dev proj includes non-strategy events; some of the malls/business parks with best vmt
-* change upzoning for more in HRA and less in Communities of Concern
 * Shift transport investments to VMT-reducing suburban rail and strong buses; make HRAs 15-minute or less 
 * logsum is redone to reflect suburban investment 
 * prevents slr
