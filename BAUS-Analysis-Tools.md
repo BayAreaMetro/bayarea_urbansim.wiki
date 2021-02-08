@@ -13,15 +13,21 @@
     * No project: FB vs NP: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=6e3250f639804deebf835e62dcaff82a)
     * No project - PBA50 NP vs PBA40 NP: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=6e3250f639804deebf835e62dcaff82a)
   * Development capacity given existing development and zoning conditions:
-    * [Draft Blueprint Capacity Analysis](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/743145/views)
-    * [Final Blueprint Capacity Analysis](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/758006/views)
+    * [Draft Blueprint Capacity Analysis in Tableau](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/743145/views)
+    * [Final Blueprint Capacity Analysis in Tableau](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/758006/views)
   * Hybrid base zoning - base zoning based on BASIS and PBA40 data: 
-    * [Draft Blueprint hybrid base zoning](https://mtcdrive.box.com/s/whrvvgbkk9aspmp8p9w0ptf6f7rgqw3n)
-    * [Final Blueprint hybrid base zoning](https://mtcdrive.box.com/s/7ibtqjkc9ywimbgglsp27r37hit5kasa) 
+    * [Draft Blueprint hybrid base zoning](https://mtcdrive.box.com/s/whrvvgbkk9aspmp8p9w0ptf6f7rgqw3n) (Box internal)
+    * [Final Blueprint hybrid base zoning](https://mtcdrive.box.com/s/7ibtqjkc9ywimbgglsp27r37hit5kasa) (Box internal)
 ## Assessing Output
-* Summaries produced with each run: Box Run Summaries (internal)
-  * Buildings, parcels, jurisdiction, superdistrict, county, TAZ
-  * Growth summaries (2015-2050): growth geographies, jurisdiction, superdistrict, county, TAZ
+* Summaries produced with each run: Box Run Summaries
+  * Contents:
+    * Buildings, parcels, jurisdiction, superdistrict, county, TAZ
+    * Growth summaries (2015-2050): growth geographies, jurisdiction, superdistrict, county, TAZ
+  * Box internal:
+    * [Draft Blueprint](https://mtcdrive.box.com/s/a7s1l9om6d4ykunxg2vt6maadmremmz7)
+    * [Final Blueprint](https://mtcdrive.box.com/s/9yqwoh9patjiga8w9sczyy4ghm0smsyk)
+    * [No Project]
+
 * Run Visualizer: [www.urbanforecast.com](www.urbanforecast.com) (see: [Visualizer guide](https://app.asana.com/0/385259290425521/1196948135299826))
   * Development-level output, with source information (BASIS/Modeled/Policy/etc)
-* Comparison to other runs: [Comparison Maps and Charts](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/756684/views)
+* Comparison to other runs: [Comparison Maps and Charts in Tableau](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/756684/views)
