@@ -11,7 +11,7 @@
 * Yuqi is point person
 * FBP regional controls but w/o UBI
 * H3 – upzone transit-rich locations to a greater degree; eliminate lower-level of upzoning for single-family home parcels
-* H5 – shift affordable housing production to transit-rich locations
+* H4 – shift affordable housing production to transit-rich locations
 * H6/H8 – eliminate mall & public land projects outside of transit-rich areas
 * EN4 – shrink urban growth boundaries to align with existing city boundaries
 * Logsums should be updated to reflect transportation strategy changes
