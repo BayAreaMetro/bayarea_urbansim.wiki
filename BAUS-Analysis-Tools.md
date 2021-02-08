@@ -1,23 +1,27 @@
 (Note: [log into ArcGIS Internal Enterprise Portal](https://app.asana.com/0/310827677834656/1186589806192353) to view the maps)
 
 ## Assessing Inputs
-* Asserted Development: [Development Projects Input Map](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=3d0b613ec26b4f70b784dbf0c820514a) 
-  Pipeline data + Policies (mall sites, public lands)
-Modeled New Development
-Growth Geography schema: Draft & Final Blueprint Growth Geographies
-Upzoning schema: 
-Draft & Final Blueprint Upzoning: dua_up
-Draft & Final Blueprint Upzoining: far_up
-Draft & Final Blueprint Upzoning: add_blgs
-Newer: ✓ Create UGB layer and add to upzoning maps
-Newer?: v2.23 zoningmods
-No project: FB vs NP
-Development capacity - given existing development and zoning conditions: Draft Blueprint Capacity Analysis &  Final Blueprint Capacity Analysis
-Hybrid base zoning - base zoning based on BASIS and PBA40 data: Draft Blueprint hybrid base zoning & Final Blueprint hybrid base zoning 
-Assessing Output
-Summaries produced with each run: Box Run Summaries
-Buildings, parcels, jurisdiction, superdistrict, county, TAZ
-Growth summaries (2015-2050): growth geographies, jurisdiction, superdistrict, county, TAZ
-Run Visualizer: www.urbanforecast.com (see: Visualizer guide)
-Development-level output, with source information (BASIS/Modeled/Policy/etc)
-Comparison to other runs: Comparison Maps and Charts
+* Asserted Development: [Development Projects Input Map](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=3d0b613ec26b4f70b784dbf0c820514a)
+  * Pipeline data + Policies (mall sites, public lands)
+* Modeled New Development
+  * Growth Geographies schema: [Draft & Final Blueprint Growth Geographies](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=8e09a956f89d43958e2ec829be547fc8)
+  * Upzoning schema: 
+    * Draft & Final Blueprint Upzoning: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=11b3a262b2c54fa591b28b0f1dd1cab6)
+    * Draft & Final Blueprint Upzoning: [far_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=46337af00a56407f847dd064574e2bba)
+    * Draft & Final Blueprint Upzoning: [add_blgs](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=2411c844a0604756bbbe127f12262122)
+    * Other FB versions: [v2.7](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=0bb7a11b92544654ad12bed672144251), [Sept release](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=e6f674745f3d4d57b9adb4aae1b917ee)
+    * No project: FB vs NP: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=6e3250f639804deebf835e62dcaff82a)
+    * No project - PBA50 NP vs PBA40 NP: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=6e3250f639804deebf835e62dcaff82a)
+  * Development capacity given existing development and zoning conditions:
+    * [Draft Blueprint Capacity Analysis](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/743145/views)
+    * [Final Blueprint Capacity Analysis](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/758006/views)
+  * Hybrid base zoning - base zoning based on BASIS and PBA40 data: 
+    * [Draft Blueprint hybrid base zoning](https://mtcdrive.box.com/s/whrvvgbkk9aspmp8p9w0ptf6f7rgqw3n)
+    * [Final Blueprint hybrid base zoning](https://mtcdrive.box.com/s/7ibtqjkc9ywimbgglsp27r37hit5kasa) 
+## Assessing Output
+* Summaries produced with each run: Box Run Summaries (internal)
+  * Buildings, parcels, jurisdiction, superdistrict, county, TAZ
+  * Growth summaries (2015-2050): growth geographies, jurisdiction, superdistrict, county, TAZ
+* Run Visualizer: [www.urbanforecast.com](www.urbanforecast.com) (see: [Visualizer guide](https://app.asana.com/0/385259290425521/1196948135299826))
+  * Development-level output, with source information (BASIS/Modeled/Policy/etc)
+* Comparison to other runs: [Comparison Maps and Charts](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/756684/views)
