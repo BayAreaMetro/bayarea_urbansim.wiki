@@ -3,6 +3,8 @@
 ## PBA50
 * [PBA50 EIR Alternatives](PBA50EIRalternatives)
 * [PBA50 Scenarios](PBA50scenarios)
+* [BAUS Strategy Coding Notes](BAUS Strategy Coding Notes)
+* [BAUS Analysis Tools](BAUS Analysis Tools)
 
 
 
