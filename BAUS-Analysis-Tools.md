@@ -1,8 +1,8 @@
 (Note: [log into ArcGIS Internal Enterprise Portal](https://app.asana.com/0/310827677834656/1186589806192353) to view the maps)
 
 ## Assessing Inputs
-Asserted Development: [Development Projects Input Map](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=3d0b613ec26b4f70b784dbf0c820514a) 
-Pipeline data + Policies (mall sites, public lands)
+* Asserted Development: [Development Projects Input Map](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=3d0b613ec26b4f70b784dbf0c820514a) 
+  Pipeline data + Policies (mall sites, public lands)
 Modeled New Development
 Growth Geography schema: Draft & Final Blueprint Growth Geographies
 Upzoning schema: 
