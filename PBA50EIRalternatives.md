@@ -9,7 +9,7 @@
 
 ## 26: Alt1 Minimize Damage Through Highly Focused Developement
 * Yuqi is point person
-* FBP regional controls but w/o UBI
+* FBP regional controls
 * H3 – upzone transit-rich locations to a greater degree; eliminate lower-level of upzoning for single-family home parcels
 * H4 – shift affordable housing production to transit-rich locations
 * H6/H8 – eliminate mall & public land projects outside of transit-rich areas
@@ -21,7 +21,7 @@
 
 ## 28: Alt2 Regional Opportunities
 * Bobby is point person
-* FBP regional controls but w/o UBI
+* FBP regional controls
 * H2 – shift affordable housing preservation strategy to COCs
 * H3 – eliminate lower-level of upzoning for single-family home parcels; increase upzoning in HRAs, decrease upzoning in non-HRAs; exempt all COCs from upzoning
 * H4 – shift affordable housing production to HRAs
