@@ -1,11 +1,11 @@
 (Note: [log into ArcGIS Internal Enterprise Portal](https://app.asana.com/0/310827677834656/1186589806192353) to view the maps)
 
 ## Assessing Inputs
-* Asserted Development: [Development Projects Input Map](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=3d0b613ec26b4f70b784dbf0c820514a)
+* Asserted Development maps: [Development Projects Input Map](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=3d0b613ec26b4f70b784dbf0c820514a)
   * Pipeline data + Policies (mall sites, public lands)
 * Modeled New Development
-  * Growth Geographies schema: [Draft & Final Blueprint Growth Geographies](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=8e09a956f89d43958e2ec829be547fc8)
-  * Zoningmods schema: 
+  * Growth Geographies schema maps: [Draft & Final Blueprint Growth Geographies](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=8e09a956f89d43958e2ec829be547fc8)
+  * Zoningmods schema maps: 
     * Draft & Final Blueprint Zoningmods: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=11b3a262b2c54fa591b28b0f1dd1cab6)
     * Draft & Final Blueprint Zoningmods: [far_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=46337af00a56407f847dd064574e2bba)
     * Draft & Final Blueprint Zoningmods: [add_blgs](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=2411c844a0604756bbbe127f12262122)
