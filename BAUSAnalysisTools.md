@@ -12,7 +12,8 @@
     * Other FB versions: [v2.7](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=0bb7a11b92544654ad12bed672144251), [Sept release](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=e6f674745f3d4d57b9adb4aae1b917ee)
     * No project: FB vs NP: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=6e3250f639804deebf835e62dcaff82a)
     * No project - PBA50 NP vs PBA40 NP: [dua_up](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=6e3250f639804deebf835e62dcaff82a)
-    * EIR Alt1 Zoningmods: [FINAL version](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=965a060bc2404980b8c56894da8e87ee) 
+    * EIR Alt1 Zoningmods: [FINAL version](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=965a060bc2404980b8c56894da8e87ee)
+    * EIR Alt2 Zoningmods: [FINAL version](https://arcgis.ad.mtc.ca.gov/portal/home/item.html?id=664aeeeff78745638a9d47f2b5316e74) 
   * Development capacity given existing development and zoning conditions:
     * [Draft Blueprint Capacity Analysis in Tableau](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/743145/views)
     * [Final Blueprint Capacity Analysis in Tableau](https://10ay.online.tableau.com/#/site/metropolitantransportationcommission/workbooks/758006/views)
